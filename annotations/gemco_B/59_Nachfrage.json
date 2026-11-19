@@ -1,0 +1,516 @@
+{
+  "conversation_id": 59,
+  "subcorpus": "gemco_B",
+  "messages": [
+    {
+      "message_id": 0,
+      "role": "Ratsuchende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 109,
+          "text": "Hey :)-Ich bin mir nicht sicher, ob das hier überhaupt der richtige Ort ist, aber ich wollte mal was fragen… ",
+          "oncoco_leaf": "CL-FB-*-*-*-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CL-FB",
+          "goemotions_lalk": "confusion",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 109,
+          "end": 183,
+          "text": "-also, woran merkt man eigentlich, ob zu Hause was nicht mehr normal ist? ",
+          "oncoco_leaf": "CL-IF-ACP-*-Req-*",
+          "oncoco_score": 0.9983,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "confusion",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 183,
+          "end": 211,
+          "text": "Ich muss halt ziemlich viel ",
+          "oncoco_leaf": "CL-IF-AO-*-Ext-*",
+          "oncoco_score": 0.9804,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 211,
+          "end": 287,
+          "text": "-machen – einkaufen, kochen und so, weil sonst halt keiner dran denkt... :/ ",
+          "oncoco_leaf": "CL-IF-ACP-*-PS-*",
+          "oncoco_score": 0.8594,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 287,
+          "end": 319,
+          "text": "Meine Eltern sind nicht schlimm ",
+          "oncoco_leaf": "CL-IF-ACP-*-PS-*",
+          "oncoco_score": 0.7344,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "disapproval",
+          "ekman": "anger",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 319,
+          "end": 417,
+          "text": "-oder so, aber manchmal hab ich das Gefühl, dass ich mich um sie kümmern muss, anstatt andersrum. ",
+          "oncoco_leaf": "CL-IF-ACP-*-OE-*",
+          "oncoco_score": 0.8405,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 417,
+          "end": 566,
+          "text": "Immer wnen ich jemand mitnehme von der Schule hab ich vorher Angst, dass die irgendwie was falsches denken könnten und das weitererzählen oder so... ",
+          "oncoco_leaf": "CL-E-*-*-PT-*",
+          "oncoco_score": 0.3987,
+          "oncoco_l3": "CL-E",
+          "goemotions_lalk": "fear",
+          "ekman": "fear",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 566,
+          "end": 606,
+          "text": "-Vielleicht übertreib ich auch einfach. ",
+          "oncoco_leaf": "CL-IF-ACP-*-Cons-*",
+          "oncoco_score": 0.3768,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 606,
+          "end": 620,
+          "text": "Keine Ahnung… ",
+          "oncoco_leaf": "CL-O-*-*-O-*",
+          "oncoco_score": 0.963,
+          "oncoco_l3": "CL-O",
+          "goemotions_lalk": "confusion",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 620,
+          "end": 684,
+          "text": "Naja vielleicht kann mir das hier irgendwie beantwortet werden?-",
+          "oncoco_leaf": "CL-IF-AO-*-Obj-*",
+          "oncoco_score": 0.8066,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        }
+      ]
+    },
+    {
+      "message_id": 1,
+      "role": "Beratende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 7,
+          "text": "Hallo! ",
+          "oncoco_leaf": "CO-FA-*-*-*-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CO-FA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 7,
+          "end": 44,
+          "text": "Danke, dass du dich an mich wendest. ",
+          "oncoco_leaf": "CO-FA-*-*-*-*",
+          "oncoco_score": 0.8584,
+          "oncoco_l3": "CO-FA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 44,
+          "end": 151,
+          "text": "Es zeigt, dass du dir Sorgen machst und nach Antworten suchst, was schon ein wichtiger erster Schritt ist. ",
+          "oncoco_leaf": "CO-IF-Mot-*-IAC-*",
+          "oncoco_score": 0.9233,
+          "oncoco_l3": "CO-IF-Mot",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 151,
+          "end": 316,
+          "text": "Es ist total verständlich, dass du dich um deine Eltern sorgst und dich manchmal überfordert fühlst, besonders wenn du das Gefühl hast, viel Verantwortung zu tragen.",
+          "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
+          "oncoco_score": 0.9992,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 318,
+          "end": 552,
+          "text": "Um besser zu verstehen, ob bei deinen Eltern etwas nicht mehr normal ist, kannst du auf Veränderungen im Verhalten achten, wie zum Beispiel ungewöhnliche Stimmungsschwankungen, Vernachlässigung von Hygiene oder Haushalt oder Rückzug. ",
+          "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
+          "oncoco_score": 0.8668,
+          "oncoco_l3": "CO-IF-HP",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 552,
+          "end": 654,
+          "text": "Aber es ist auch wichtig zu wissen, dass nicht alles, was anders ist, gleich problematisch sein muss. ",
+          "oncoco_leaf": "CO-IF-HP-*-ICO-*",
+          "oncoco_score": 0.3336,
+          "oncoco_l3": "CO-IF-HP",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 654,
+          "end": 735,
+          "text": "Manchmal verändern sich Menschen einfach durch Stress oder andere Lebensumstände.",
+          "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
+          "oncoco_score": 0.5784,
+          "oncoco_l3": "CO-IF-HP",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 737,
+          "end": 818,
+          "text": "Hierbei kann es hilfreich sein, deine eigenen Ressourcen und Stärken zu fördern. ",
+          "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
+          "oncoco_score": 0.9365,
+          "oncoco_l3": "CO-IF-HP",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 818,
+          "end": 923,
+          "text": "Du hast bereits den Mut gezeigt, dich hier zu melden und nach Rat zu fragen – das ist eine große Stärke! ",
+          "oncoco_leaf": "CO-IF-Mot-*-ITA-*",
+          "oncoco_score": 0.8686,
+          "oncoco_l3": "CO-IF-Mot",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 923,
+          "end": 1084,
+          "text": "Überlege, welche Fähigkeiten du hast, um mit der Situation umzugehen, und entwickle konkrete Handlungsschritte, die auf deinen vorhandenen Fähigkeiten aufbauen. ",
+          "oncoco_leaf": "CO-IF-Mot-*-IEM-*",
+          "oncoco_score": 0.9962,
+          "oncoco_l3": "CO-IF-Mot",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1084,
+          "end": 1246,
+          "text": "Zum Beispiel könntest du dir kleine Ziele setzen, wie regelmäßig mit einer vertrauten Person zu sprechen oder dir Unterstützung bei bestimmten Aufgaben zu holen. ",
+          "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
+          "oncoco_score": 0.8638,
+          "oncoco_l3": "CO-IF-HP",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1246,
+          "end": 1355,
+          "text": "Das stärkt dein Selbstwirksamkeitsempfinden und gibt dir das Gefühl, die Situation aktiv gestalten zu können.",
+          "oncoco_leaf": "CO-IF-Mot-*-IEM-*",
+          "oncoco_score": 0.4629,
+          "oncoco_l3": "CO-IF-Mot",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1357,
+          "end": 1454,
+          "text": "Außerdem kann es hilfreich sein, die Dynamiken innerhalb deiner Familie genauer zu reflektieren. ",
+          "oncoco_leaf": "CO-IF-RA-*-N-RAFa",
+          "oncoco_score": 0.8352,
+          "oncoco_l3": "CO-IF-RA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1454,
+          "end": 1551,
+          "text": "Du könntest dir überlegen, welche Rollen du einnimmst und wie die Rollen deiner Eltern aussehen. ",
+          "oncoco_leaf": "CO-IF-RA-*-N-RAFa",
+          "oncoco_score": 0.9262,
+          "oncoco_l3": "CO-IF-RA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1551,
+          "end": 1620,
+          "text": "Wie beeinflussen eure gegenseitigen Erwartungen das Verhalten aller? ",
+          "oncoco_leaf": "CO-IF-AC-RE-RCR-*",
+          "oncoco_score": 0.7584,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1620,
+          "end": 1659,
+          "text": "Welche wiederkehrenden Muster gibt es? ",
+          "oncoco_leaf": "CO-IF-RA-*-RP-*",
+          "oncoco_score": 0.4195,
+          "oncoco_l3": "CO-IF-RA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1659,
+          "end": 1784,
+          "text": "Das kann dir helfen, neue Perspektiven zu entwickeln und vielleicht auch Wege zu finden, wie du dich selbst entlasten kannst.",
+          "oncoco_leaf": "CO-IF-AO-*-ICO-*",
+          "oncoco_score": 0.9847,
+          "oncoco_l3": "CO-IF-AO",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        }
+      ]
+    },
+    {
+      "message_id": 2,
+      "role": "Ratsuchende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "text": "Danke für deine Antwort… :) ",
+          "oncoco_leaf": "CL-IF-HP-*-PosF-*",
+          "oncoco_score": 0.9991,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "gratitude",
+          "ekman": "joy",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 28,
+          "end": 89,
+          "text": "also so Veränderungen hab ich schon bemerkt in letzter Zeit… ",
+          "oncoco_leaf": "CL-IF-AO-*-Ext-*",
+          "oncoco_score": 0.6367,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "realization",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 89,
+          "end": 208,
+          "text": "also das Trinken ist halt bisschen mehr geworden von Beiden, aber weiß nicht, ob das schon als großes Problem zählt :/ ",
+          "oncoco_leaf": "CL-IF-ACP-*-PD-*",
+          "oncoco_score": 0.969,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 208,
+          "end": 308,
+          "text": "ab wann würdest du sagen, ist da ne Grenze überschritten, weiß nicht ob ich da nicht übertreibe? :/ ",
+          "oncoco_leaf": "CL-IF-ACP-*-Req-*",
+          "oncoco_score": 0.9991,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 308,
+          "end": 374,
+          "text": "weil du hast ja geschrieben, kann ja auch der Stress sein oder so-",
+          "oncoco_leaf": "CL-E-*-*-PT-*",
+          "oncoco_score": 0.1735,
+          "oncoco_l3": "CL-E",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        }
+      ]
+    },
+    {
+      "message_id": 3,
+      "role": "Ratsuchende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 53,
+          "text": "Ich überlege mal was ich so für Ziele setzen könnte… ",
+          "oncoco_leaf": "CL-IF-HP-*-RepRA-*",
+          "oncoco_score": 0.4404,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "curiosity",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 53,
+          "end": 117,
+          "text": "kann irgendwie gerade nicht so sagen, was ich da machen könnte… ",
+          "oncoco_leaf": "CL-IF-AO-*-Ext-*",
+          "oncoco_score": 0.5369,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 117,
+          "end": 229,
+          "text": "bei vertrauten Personen weiß ich nicht, ob die nicht gleich voll übertreiben mit weiteren Schritten oder so… :/ ",
+          "oncoco_leaf": "CL-IF-ACP-*-PD-*",
+          "oncoco_score": 0.9792,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "confusion",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 229,
+          "end": 303,
+          "text": "hab auch nicht so viel Zeit für noch mehr, ist eh schon so stressig gerade",
+          "oncoco_leaf": "CL-IF-AO-*-Ext-*",
+          "oncoco_score": 0.8263,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "sadness",
+          "ekman": "sadness",
+          "is_co": false,
+          "is_cl": true
+        }
+      ]
+    },
+    {
+      "message_id": 4,
+      "role": "Ratsuchende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 131,
+          "text": "Also gerade fühl ich mich eher wie die Mama von meinen Eltern, nicht so als wären die so meine Eltern, verstehst du was ich meine? ",
+          "oncoco_leaf": "CL-IF-ACP-*-PD-*",
+          "oncoco_score": 0.782,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "curiosity",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 131,
+          "end": 285,
+          "text": "-Also ich erwarte jetzt nicht so viel von denen, eigentlich nur, dass die halt auch mal was im Haushalt machen, kochen und halt so Eltern Sachen machen…. ",
+          "oncoco_leaf": "CL-IF-ACP-*-PD-*",
+          "oncoco_score": 0.6149,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 285,
+          "end": 360,
+          "text": "Aber hab das Gefühl, das nehmen die gar nicht als so deren Aufgabe wahr :/ ",
+          "oncoco_leaf": "CL-IF-HP-*-NegFR-*",
+          "oncoco_score": 0.9153,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "disapproval",
+          "ekman": "anger",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 360,
+          "end": 524,
+          "text": "ist halt eigentlich jeden Tag gleich, die stehen spät auf und machen so worauf die Bock haben und ich komme heim, koche, gehe einkaufen und was halt noch so anfällt",
+          "oncoco_leaf": "CL-IF-ACP-*-PS-*",
+          "oncoco_score": 0.9969,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        }
+      ]
+    }
+  ]
+}

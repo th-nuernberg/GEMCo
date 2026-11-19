@@ -1,0 +1,67 @@
+{
+  "conversation_id": 78,
+  "subject": "Bin ich hier richtig?",
+  "subcorpus": "gemco_B",
+  "messages": [
+    {
+      "message_id": 0,
+      "role": "Ratsuchende",
+      "timestamp": "14.10.2020 15:06",
+      "content": "Guten Tag,-ich soll mich hier glaube ich beraten lassen, bin ich hier richtig? Meine Frau sagt ich trinke zu viel und mein Chef macht mir auch Stress. Kann ich hier Tipps oder so haben?"
+    },
+    {
+      "message_id": 1,
+      "role": "Beratende",
+      "timestamp": "15.10.2020 13:38",
+      "content": "Hallo, -jeder der sich und seinen Konsum reflektieren möchte ist hier richtig. Dabei spielt es keine Rolle ob es sich um eine Sucht oder nur einen kurzfristigen erhöhten Konsum handelt. -Wie ist denn ihre eigene Wahrnehmung? Denken Sie, es ist noch im richtigen Maße oder haben Ihre Frau und der Chef Recht? -Um Ihnen wertvolle und richtige Tipps zu geben, wäre es aber wichtig mehr über Ihre Trinkgewohnheiten und Gründe zu erfahren. -Welcher Zweck hat der Alkohol für Sie und wann trinken Sie wieviel. -Je mehr Sie mir berichten können umso besser kann ich Sie verstehen und mich in Sie hinein versetzen. -Eine Beschönigung der Situation würde hierbei nichts bringen. -Ich freue mich wieder von Ihnen zu hören."
+    },
+    {
+      "message_id": 2,
+      "role": "Ratsuchende",
+      "timestamp": "15.10.2020 15:48",
+      "content": "Hallo, also ja kann schon sein dass ich mal ab und an ein Glas zu viel habe, aber so ein bisschen ist das ja normal oder nicht? Ich muss ja auch hart arbeiten und bei dem stressigen Schichtdienst ist es ja auch wichtig in der freien Zeit richtig entspannen zu können. Ich meine die haben vielleicht schon recht, dass es manchmal viel ist was ich trinke... aber verstehen tun die mich alle nicht wirklich. Das Problem ist halt, meine Frau meint sie lässt sich scheiden wenn sich nichts ändert und die Kinder will ich ja trotzdem noch sehen und ein guter Vater sein."
+    },
+    {
+      "message_id": 3,
+      "role": "Beratende",
+      "timestamp": "19.10.2020 08:48",
+      "content": "Natürlich ist es auch normal, dass man mal etwas mehr trinkt als man sollte. Das Problem mit dem Alkohol ist nur, die Schwelle ist sehr dünn zwischen normal und problematisch und der Prozess so schleichend, dass man ihn meistens nicht mitbekommt, wenn man die Schwelle übertritt. -Haben Sie denn schonmal probiert, eine Weile nichts zu trinken und zu sehen was es mit Ihnen macht? -Was genau meinen Sie damit, dass Sie keiner versteht?"
+    },
+    {
+      "message_id": 4,
+      "role": "Ratsuchende",
+      "timestamp": "23.10.2020 12:25",
+      "content": "Also ich glaube einfach meine Frau und auch mein Chef haben gar keine Vorstellung wie anstrengend das alles ist. Die verlangen alle von mir, dass ich alles perfekt mache und wenn ich dann halt müde bin und mal ein, zwei Bier trinke um runter zu kommen, ist es denen auch wieder nicht recht. Das mit dem nichts trinken hat bei mir bis jetzt nicht so funktioniert, aber ich trinke ja auch nichts hartes oder so, außer mal am Wochende ein, zwei Absacker. Wenn ich halt ab und an ein Bierchen unterm Tag trinke kann ich mich auch viel besser auf den Job konzentrieren und habe auch mehr Spaß mit den Kindern."
+    },
+    {
+      "message_id": 5,
+      "role": "Beratende",
+      "timestamp": "24.10.2020 14:18",
+      "content": "Solange kein Suchtproblem besteht, ist gegen 1-2 Bier nichts einzuwenden. Allerdings sollten Sie Ihrem Körper auch immer wieder Ruhetage verschaffen. Es sollte mindestens 2 Tage in der Woche geben, an denen Sie keinen Alkohol zu sich nehmen, damit sich die Organe erholen können und die Reststoffe die sich im Körper ansammeln entfernen kann. Denken Sie das wäre möglich?\n\nWelche anderen Möglichkeiten der Entspannung haben Sie denn? Vielleicht Sport? Einmal richtig auspowern hilft oftmals sehr gut. Oder Meditations-/Achtsamkeitsübungen? Dort können Sie sich 10 Minuten nur für sich nehmen und versuchen zu ergründen wie es Ihnen aktuell wirklich geht, wo der Schuh drückt und aus den positiven Gefühlen neue Energie schöpfen.\n\nHaben Sie denn mal mit Ihrer Frau darüber gesprochen, dass Sie einen solch großen Druck verspüren und das Gefühl haben es Ihr nicht recht zu machen? Vielleicht ist sie auch nur um Sie besorgt und versucht positive Veränderung beizuführen, dass Sie sich von Ihrer Arbeit erholen können."
+    },
+    {
+      "message_id": 6,
+      "role": "Ratsuchende",
+      "timestamp": "25.10.2020 14:11",
+      "content": "Mh, ja also ganz ohne kann ich mir den Tag aktuell nichts so wirklich vorstellen und für irgendwelche anderen Aktivitäten habe ich nach der Arbeit einfach keine Energie mehr. Da wollen die Kinder und meine Frau ja auch immer was von mir... da bleibt dann keine Zeit mehr für Entspannung. Von so Mediation  halte ich eigentlich nichts, aber wen sie das vorschlagen, mache ich das einfach mal... meiner Frau wird das sicher auch gefallen, wenn sie sieht, dass ich mich bemühe."
+    },
+    {
+      "message_id": 7,
+      "role": "Ratsuchende",
+      "timestamp": "25.10.2020 14:12",
+      "content": "Ich denke auch, dass meine Frau sich nur Sorgen macht. Weil sie halt auch an die Kinder denkt und ich da auch momentan nicht die größte Hilfe bin. Aber ich will ihr jetzt auch nicht meine Problemchen da aufhalsen. Ich bin ja auch der Mann im Haus und sollte das schon einfach selber hinbekommen."
+    },
+    {
+      "message_id": 8,
+      "role": "Beratende",
+      "timestamp": "31.10.2020 13:41",
+      "content": "Vielleicht bietet sich aber auch eine gemeinsame Aktivität mit den Kinder und/oder ihrer Frau an. Versuchen Sie doch mal eine gemeinsames Interesse zwischen Ihnen zu finden. Durch die Motivation durch die anderen werden Sie auch wieder Kraft finden etwas zu unternehmen und aus den positiven Gefühlen dann auch wieder neue Kraft schöpfen.\n\nGerne können Sie auch die Übungen gemeinsam mit Ihrer Frau machen, wenn Sie denken, dass diese ihr auch gefallen würden. So haben Sie gleichzeitig Zeit mit Ihr verbracht und konnten etwas für Ihre Energie tun.\n\nEs geht ja auch nicht immer um Probleme aufhalsen. Denken Sie nicht, dass Ihre Frau es auch als eine große Stärke ansieht, wenn Sie es schaffen zu Ihren Schwächen zu stehen und diese angehen und sich ihr gegenüber öffnen. Dafür ist doch auch eine Partnerschaft da. Erinnern Sie sich noch an den Satz: in guten wie in schlechten Zeiten ?"
+    },
+    {
+      "message_id": 9,
+      "role": "Ratsuchende",
+      "timestamp": "05.11.2020 11:40",
+      "content": "Mh ja, vielleicht frage ich sie mal, ob sie das gemeinsam machen will. Und ja ich glaube schon auch, dass sie es verstehen würde, aber ich habe das Gefühl es ist einfacher das mit mir selber auszumachen und wenn dabei das ein oder andere Gläschen hilft finde ich das nicht schlimm. Aber das mit den Kindern geht mir schon nah, weil meine Frau auch meinte, ich wäre in letzer Zeit kein guter Vater..."
+    }
+  ]
+}

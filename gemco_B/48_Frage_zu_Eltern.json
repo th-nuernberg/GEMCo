@@ -1,0 +1,37 @@
+{
+  "conversation_id": 48,
+  "subject": "Frage zu Eltern",
+  "subcorpus": "gemco_B",
+  "messages": [
+    {
+      "message_id": 0,
+      "role": "Ratsuchende",
+      "timestamp": "27.11.2023 12:11",
+      "content": "Hey, ich bin mir nicht sicher, ob das hier überhaupt der richtige Ort ist, aber ich wollte mal fragen…-also, woran merkt man eigentlich, ob zu Hause was nicht mehr normal ist? Ich muss halt ziemlich viel-machen – einkaufen, kochen und so, weil sonst halt keiner dran denkt. Meine Eltern sind nicht schlimm-oder so, aber manchmal hab ich das Gefühl, dass ich mich um sie kümmern muss, anstatt andersrum.-Ihre Flaschen haben sie früher wenigstens weggeräumt, die Mühe machen sie sich jetzt nicht mal-mehr. Immer wnen ich jemand mitnehme von der Schule hab ich vorher Angst, dass die was merken.-Vielleicht übertreib ich auch einfach. Keine Ahnung…-Ich hoffe das war ok das ich das jetzt so geschrieben habe und sie verurteile mich und meine Familie nicht gleich.\n\nNathalie-"
+    },
+    {
+      "message_id": 1,
+      "role": "Beratende",
+      "timestamp": "28.11.2023 12:38",
+      "content": "Liebe Nathalie,\n\nerstmal danke, dass du dich getraut hast zu schreiben. Es war absolut richtig, dich hier zu melden – und ja, das ist genau der richtige Ort für so eine Frage.\n\nWas du beschreibst, klingt ganz schön belastend. Es ist überhaupt nicht übertrieben, sich Gedanken zu machen, wenn man zu Hause viel Verantwortung übernehmen muss – vor allem, wenn es sich so anfühlt, als würde sich niemand um dich kümmern, sondern eher umgekehrt. Das darf man schwierig finden. Und es ist sehr verständlich, dass du dir Sorgen machst, was andere mitbekommen könnten, wenn du Besuch hast.\n\nDu schreibst, dass du das Gefühl hast, deine Eltern „sind nicht schlimm oder so“ – und trotzdem übernimmst du sehr viel, auch Dinge, für die eigentlich Erwachsene zuständig sein sollten. Das nennt man manchmal auch Rollentausch, und das kann in Familien mit Suchtproblemen vorkommen.\n\nDarf ich dich fragen, wie alt du bist? Dann kann ich besser einschätzen, wie ich dich unterstützen kann.\n\nUnd keine Sorge – ich bin nicht hier, um zu verurteilen. Es geht darum, dich zu unterstützen, wenn du das möchtest.\n\nWenn du magst, können wir gemeinsam überlegen, wie es dir leichter gehen könnte.\n\nViele Grüße-Judith Schreiter-"
+    },
+    {
+      "message_id": 2,
+      "role": "Ratsuchende",
+      "timestamp": "28.11.2023 13:30",
+      "content": "Hallo Frau Schreiter,\n\ndas klingt gut, dass ich eine richtige Anlaufstelle gefunden habe. Ich habe den Weg der Online-Beratung gewählt, da es mir so leichter fällt, über meine Gedanken zu sprechen. -Das mit dem Alter, dass ist so eine Sache. Ich weiß nicht, wenn ich Ihnen man richtiges Alter verrate ob dass dann irgendwelche Konsequenzen für mich oder meine Eltern haben könnte. :/ Davor habe ich Angst. -Da die Situation mich schon belastet, brauchte ich Ihre Unterstützung, um die Situation zu schaffen. -"
+    },
+    {
+      "message_id": 3,
+      "role": "Ratsuchende",
+      "timestamp": "28.11.2023 13:30",
+      "content": "Was kann ich mir unter der Unterstützung vorstellen?-Wie läuft die Online-Beratung allgemein ab?-Ist die Beratung begrenzt?"
+    },
+    {
+      "message_id": 4,
+      "role": "Ratsuchende",
+      "timestamp": "28.11.2023 13:31",
+      "content": "Vielen Dank & Viele Grüße -Nathalie! :)"
+    }
+  ]
+}

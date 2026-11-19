@@ -1,0 +1,480 @@
+{
+  "conversation_id": 85,
+  "subcorpus": "gemco_B",
+  "messages": [
+    {
+      "message_id": 0,
+      "role": "Ratsuchende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 6,
+          "text": "Hallo,",
+          "oncoco_leaf": "CL-FB-*-*-*-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CL-FB",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 8,
+          "end": 422,
+          "text": "mein Chef hat gesagt, ich soll mir Hilfe suchen, sonst wirds eng mit dem Job.-Er meint ich trink zu viel und das merkt man bei der Arbeit.-Vor allem in der Nachtschicht trinkt halt jeder 1, 2 Bier und man ist ein richtiger Außenseiter wenn nicht.-Und ich trink auch so gern mal ein Bier allein schon um mit dem Stress von daheim klar zu kommen.-Ich brauche eine Lösung wie ich es schaffe nicht gekündigt zu werden.",
+          "oncoco_leaf": "CL-IF-ACP-*-PS-*",
+          "oncoco_score": 0.9951,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 424,
+          "end": 437,
+          "text": "Gruß-Frederic",
+          "oncoco_leaf": "CL-FB-*-*-*-*",
+          "oncoco_score": 0.9202,
+          "oncoco_l3": "CL-FB",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        }
+      ]
+    },
+    {
+      "message_id": 1,
+      "role": "Beratende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 6,
+          "text": "Hallo ",
+          "oncoco_leaf": "CO-FA-*-*-*-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CO-FA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 6,
+          "end": 16,
+          "text": "Frederic, ",
+          "oncoco_leaf": "CO-FA-*-*-*-*",
+          "oncoco_score": 0.585,
+          "oncoco_l3": "CO-FA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 16,
+          "end": 49,
+          "text": "-vielen Dank für Ihre Nachricht! ",
+          "oncoco_leaf": "CO-IF-Mot-*-ITA-*",
+          "oncoco_score": 0.9987,
+          "oncoco_l3": "CO-IF-Mot",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 49,
+          "end": 166,
+          "text": "-Aus Ihrer Zeilen entnehme ich, dass ihr Chef auf Sie zugekommen ist, aufgrund Ihres Alkoholkonsums am Arbeitsplatz. ",
+          "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
+          "oncoco_score": 0.9996,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 166,
+          "end": 298,
+          "text": "Den Konsum möchten Sie reduzieren, damit es keine weiteren Auffälligkeiten gibt und Ihr Arbeitsplatz dadurch nicht in Gefahr gerät. ",
+          "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
+          "oncoco_score": 0.9986,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 298,
+          "end": 432,
+          "text": "-Damit es zu keiner weiteren alkoholbedingten Auffälligkeit kommt, raten wir Ihnen zu einer konkreten Punktabstinenz am Arbeitsplatz. ",
+          "oncoco_leaf": "CO-IF-AO-*-ICO-*",
+          "oncoco_score": 0.2813,
+          "oncoco_l3": "CO-IF-AO",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 432,
+          "end": 581,
+          "text": "Das heißt, durch Verzicht von Alkohol am Arbeitsplatz würden Sie erst einmal weitere alkoholbezogene Auseinandersetzungen mit Ihrem Chef verhindern. ",
+          "oncoco_leaf": "CO-IF-HP-*-IF-*",
+          "oncoco_score": 0.9285,
+          "oncoco_l3": "CO-IF-HP",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 581,
+          "end": 1017,
+          "text": "-Erscheint dies Ihnen realistisch umsetzbar, das Sie kein Bier trinken, wenn andere Kollegen während der Nachtschicht einen trinken?-Kam es in der Vergangenheit auch bezüglich Restalkohols aus der Freizeit zu kritischen Rückmeldungen von Ihrem Chef?-Wenn ggf. ja, wäre dies ein Hinweis für Sie, dass auch das Bier zuhause wegen Ihres beschriebenen Stresses zuhause ebenfalls ein Punkt für die Gefährdung des Arbeitsplatzes sein könnte. ",
+          "oncoco_leaf": "CO-IF-AC-RF-RPA-*",
+          "oncoco_score": 0.954,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1017,
+          "end": 1079,
+          "text": "Könnten Sie uns die Stresssituation zuhause näher beschreiben?",
+          "oncoco_leaf": "CO-IF-RA-*-RP-*",
+          "oncoco_score": 0.9434,
+          "oncoco_l3": "CO-IF-RA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1081,
+          "end": 1158,
+          "text": "Mit freundlichem Gruß aus der Fachambulanz für Suchtkranke aus Gelsenkirchen-",
+          "oncoco_leaf": "CO-FC-*-*-F-*",
+          "oncoco_score": 0.9988,
+          "oncoco_l3": "CO-FC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        }
+      ]
+    },
+    {
+      "message_id": 2,
+      "role": "Ratsuchende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "text": "Hallo Suchtberatung,",
+          "oncoco_leaf": "CL-FB-*-*-*-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CL-FB",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 22,
+          "end": 205,
+          "text": "also in der Arbeit nichts zu trinekn fällt mir wahrscheinlich schwer, aber ich hab aktuell keine andere Wahl als das zu versuchen.-Wegen Restalkohol hat sich mein Chef nie beschwert. ",
+          "oncoco_leaf": "CL-IF-Mot-*-RC-*",
+          "oncoco_score": 0.6174,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "disappointment",
+          "ekman": "sadness",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 205,
+          "end": 365,
+          "text": "Es geht eher mal um ein Bier zu viel.-Daheim kommt mein trinken logischerweise auch nicht super an.-Zwischen mir und meiner Frau kracht es momentan immer mehr. ",
+          "oncoco_leaf": "CL-IF-ACP-*-PS-*",
+          "oncoco_score": 0.9841,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 365,
+          "end": 559,
+          "text": "-Besser gesagt meine Frau meinte, dass wenn sich nicht bald wa ändert, dass es vorbei ist.-Wenn wir reden, geht’s eigentlich nur noch darum, was ich falsch mache.-Was wäre eine Lösung für mich? ",
+          "oncoco_leaf": "CL-IF-ACP-*-PD-*",
+          "oncoco_score": 0.994,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 559,
+          "end": 626,
+          "text": "Von heute auf morgen trocken werden, kann ich mir nicht vorstellen.",
+          "oncoco_leaf": "CL-IF-HP-*-NegFR-*",
+          "oncoco_score": 0.9952,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 628,
+          "end": 648,
+          "text": "Beste Grüße-Frederic",
+          "oncoco_leaf": "CL-FC-*-*-F-*",
+          "oncoco_score": 0.3951,
+          "oncoco_l3": "CL-FC",
+          "goemotions_lalk": "gratitude",
+          "ekman": "joy",
+          "is_co": false,
+          "is_cl": true
+        }
+      ]
+    },
+    {
+      "message_id": 3,
+      "role": "Beratende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 125,
+          "text": "Hallo Frederic,-wie Sie beschrieben haben, wurden Sie von Ihrem Chef und von Ihrer Frau bezüglich des Alkohols angesprochen. ",
+          "oncoco_leaf": "CO-FA-*-*-*-*",
+          "oncoco_score": 0.7999,
+          "oncoco_l3": "CO-FA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 125,
+          "end": 261,
+          "text": "Wie geht es Ihnen denn damit und was haben diese Gespräche in Ihnen ausgelöst?-Wie sieht dies denn mit dem Trinkverhalten zu Hause aus? ",
+          "oncoco_leaf": "CO-IF-RA-*-RP-*",
+          "oncoco_score": 0.9873,
+          "oncoco_l3": "CO-IF-RA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 261,
+          "end": 387,
+          "text": "Kommt es zum Trinkverhalten wenn es zwischen Ihnen und Ihrer Frau gekracht hat oder kracht es, weil Sie davor getrunken haben?",
+          "oncoco_leaf": "CO-IF-AC-RF-RLS-H",
+          "oncoco_score": 0.9634,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 389,
+          "end": 586,
+          "text": "Das waren gerade einige Fragen, hierbei wollte ich im nächsten Schritt vor allem erfragen, wie Sie mit schlechten Gefühlen und Stresssituationen umgehen, oder in der Vergangenheit umgegangen sind. ",
+          "oncoco_leaf": "CO-IF-AO-*-ICO-*",
+          "oncoco_score": 0.6068,
+          "oncoco_l3": "CO-IF-AO",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 586,
+          "end": 727,
+          "text": "Vor allem auch mit Ihnen ins Gespräch gehen, was Sie denn gerade am Alltag motiviert und ob sie jemanden haben der Sie emotional unterstützt.",
+          "oncoco_leaf": "CO-IF-AC-RF-RLS-SR",
+          "oncoco_score": 0.9842,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 729,
+          "end": 820,
+          "text": "Da Sie schreiben, Sie können sich nicht vorstellen von heute auf morgen trocken zu werden. ",
+          "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
+          "oncoco_score": 0.9996,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 820,
+          "end": 916,
+          "text": "Haben Sie denn schonmal versucht den Konsum zu reduzieren oder versucht 1 Tag ohne auszukommen? ",
+          "oncoco_leaf": "CO-IF-AC-RF-RPA-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 916,
+          "end": 991,
+          "text": "-Glauben Sie, dass Sie nicht auf den Alkohol verzichten können oder wollen?",
+          "oncoco_leaf": "CO-IF-AC-RF-RLS-H",
+          "oncoco_score": 0.9989,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 993,
+          "end": 1047,
+          "text": "Im letzten Absatz sprachen Sie von Lösungsvorschläge. ",
+          "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
+          "oncoco_score": 0.9987,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1047,
+          "end": 1168,
+          "text": "In Ihrer Vorstellung, was bräuchten Sie aktuell, beziehungsweise was ist ihr Ziel und wie kann ich Sie dabei unterstützen",
+          "oncoco_leaf": "CO-IF-AC-RF-RC-*",
+          "oncoco_score": 0.7416,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1170,
+          "end": 1209,
+          "text": "Mit freundlichem Gruß aus Gelsenkirchen",
+          "oncoco_leaf": "CO-FC-*-*-F-*",
+          "oncoco_score": 0.999,
+          "oncoco_l3": "CO-FC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        }
+      ]
+    },
+    {
+      "message_id": 4,
+      "role": "Ratsuchende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 6,
+          "text": "Hallo,",
+          "oncoco_leaf": "CL-FB-*-*-*-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CL-FB",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 8,
+          "end": 265,
+          "text": "also mein Ziel wäre es, dass ich meinen Job behalten könnte und das meine Ehe und das Familienleben ingesamt wieder in Ordnung ist.-Die Gespräche mit meinem Chef und meiner Frau machen mich schon sauer, aber ich seh schon irgendwo ein, dass sie recht haben.",
+          "oncoco_leaf": "CL-IF-AO-*-Obj-*",
+          "oncoco_score": 0.9978,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "realization",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 267,
+          "end": 305,
+          "text": "Das mit demTrinken ist so eine Sache. ",
+          "oncoco_leaf": "CL-IF-ACP-*-PS-*",
+          "oncoco_score": 0.9958,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 305,
+          "end": 377,
+          "text": "-Es löst einerseits den Stress aus, hilft mir aber auch damit umzugehen.",
+          "oncoco_leaf": "CL-IF-AO-*-Obj-*",
+          "oncoco_score": 0.302,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "approval",
+          "ekman": "joy",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 379,
+          "end": 420,
+          "text": "Ich versuche aktuell weniger zu trinken. ",
+          "oncoco_leaf": "CL-IF-HP-*-RepRA-*",
+          "oncoco_score": 0.8002,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "approval",
+          "ekman": "joy",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 420,
+          "end": 569,
+          "text": "-Ich merk dabei, dass meine Stimmung schlechter wird und ich gereizter bin.-Muss ich das einfach aushalten oder gibt es hier irgendwelche Strategien?",
+          "oncoco_leaf": "CL-IF-ACP-*-Req-*",
+          "oncoco_score": 0.5496,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "nervousness",
+          "ekman": "fear",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 571,
+          "end": 591,
+          "text": "Beste Grüße-Frederic",
+          "oncoco_leaf": "CL-FC-*-*-F-*",
+          "oncoco_score": 0.3951,
+          "oncoco_l3": "CL-FC",
+          "goemotions_lalk": "gratitude",
+          "ekman": "joy",
+          "is_co": false,
+          "is_cl": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "conversation_id": 50,
+  "subject": "Rechtsfragen",
+  "subcorpus": "gemco_B",
+  "messages": [
+    {
+      "message_id": 0,
+      "role": "Ratsuchende",
+      "timestamp": "20.11.2023 12:14",
+      "content": "Hey. Ich hab da paar Fragen. Ich kiff gerne mal so bei Partys mit paar Freunden. Jetzt wurde ich von der Polizei angehalten, aber war noch nichtmal high. Können die das trotzdem nachweisen? Meine Eltern meinten ich soll mal mit wem reden. Verliere ich jetzt meinen Führerschein oder was kann da so passieren?-Lukas -"
+    },
+    {
+      "message_id": 1,
+      "role": "Beratende",
+      "timestamp": "28.11.2023 12:45",
+      "content": "Hallo Lukas,-ich bin Stephan und begleite dich gern bei deinem Anliegen. Alles was wir bereden unterliegt der Schweigepflicht.-Du sagst deine Eltern haben dich auf die Beratung gebracht. Ich finde es gut, dass du von dir aus auch nach Unterstützung fragst. Hier bekommst du Infos und kannst all deine Fragen klären. Schön, wenn du für dich sorgst. -Du sagst du kiffst ab und zu mit Freunden. Wenn du in dem Moment der Verkehrskontrolle nicht high warst und die Polizei mit dir keinerlei Drogentest gemacht hat, haben sie nur dein Verhalten als Anhaltspunkt, ob du was nimmst oder nicht. Manchmal halten sie  aufgrund von auffälligem Fahrverhalten Leute an. Warst du auffällig im Fahrverhalten? Hbaen sie dich dazu befragt?-Sollten sie doch eine Urinkontrolle gemacht haben, kann ich dir sagen, dass die Nachweisbarkeit von THC (hauptwirkstoff von Cannabis) davon abhängt wie wie regelmäßig man kifft. Wenn du Fr, Sa und So jeden tag mit Freunden kifft ist es etwas anderes, als wenn du 1mal im Monat kiffst. Außerdem ist es wichtig wann dein letzter Joint vor der Verkehrskontrolle war. Wenn er 3 Stunden davor war, kann es durchaus sein, das das Highgefühl weg ist, aber der Konsum noch Auswirkungen auf dein Fahrverhalten hatte. Sag doch gern etwas mehr dazu. -Wenn die Polizei Auffälligkeiten fest stellt, meldet sie einen positiven Urintest der Straßenverkehrsbehörde und diese entscheidet, ob und welche Maßnahemn man machen muss, um den Führerschein zu behalten. Die schrieben dir dazu dann Post.-Der Führerschein ist dir sicher wichtig - ebenso siehst du auch, dass kiffen andere Auswirkungen hat. Zum Beispiel wird der Austausch mit deinen Eltern schwieriger oder dein Antrieb kan nachlassen. Wenn du bemerkst, dass das Kiffen sich schlecht auf dein Leben auswirkt, lade ich dich ein mit mir dazu im Austausch zu sein. Über Suchtberatung online kannst du deine Gründe für Konsum und Gründe, die dagegen sprechen, erarbeiten. Einfach um eine gute Entscheidung zu treffen, ob und wenn ja, wann du kiffen magst. Denn du bist am drücker und niemand sonst kann für dich entscheiden.\n\nJetzt wünsch ich dir erst einmal, dass du mit dem aktuellen Stress mit der Polizei und deinen Eltern einen guten Umgang findest- einen ohne Konsum. Damit es dir bald besser gehen kann. Ich versorge dich grn mit INfos und stehe zum Austausch zu deiner Verfügung.\n\nViele Grüße-Stephan"
+    },
+    {
+      "message_id": 2,
+      "role": "Ratsuchende",
+      "timestamp": "30.11.2023 16:26",
+      "content": "Hi. Danke für die Infos. Ne die meinten ist eine allgemeine Verkehrskontrolle, aber wollten irgendwie auch dann nen Drogentest machen. Also war halt erst so ein Schnelltestding aber der ist bisschen angeschlagen und dann musste ich halt richtig. Aber bin jetzt nicht irgendwie Schlangenlinien oder so gefahren. Ich kiffe halt so 2-3 Joints am Wochenende mit meinen Freunden wenn wir feiern oder so. Und mein letzter Joint vor der Kontrolle war so 2 Tage her. Also war halt nicht mehr high. Muss ich jetzt dann irgendwie damit rechnen, dass ich meinen Lappen los bin? Hätte ich nämlich gar keinen Bock drauf so... Meine Eltern waren eigentlich immer ganz cool so damit. Erst seit der Kontrolle stressen die bisschen. Also hatten da jetzt nie irgendwie Streit oder so. Gruß Lukas"
+    }
+  ]
+}

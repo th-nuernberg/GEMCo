@@ -1,0 +1,552 @@
+{
+  "conversation_id": 60,
+  "subcorpus": "gemco_B",
+  "messages": [
+    {
+      "message_id": 0,
+      "role": "Ratsuchende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 109,
+          "text": "Hey :)-ich bin mir nicht sicher, ob das hier überhaupt der richtige Ort ist, aber ich wollte mal was fragen… ",
+          "oncoco_leaf": "CL-FB-*-*-*-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CL-FB",
+          "goemotions_lalk": "confusion",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 109,
+          "end": 183,
+          "text": "-also, woran merkt man eigentlich, ob zu Hause was nicht mehr normal ist? ",
+          "oncoco_leaf": "CL-IF-ACP-*-Req-*",
+          "oncoco_score": 0.9983,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "confusion",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 183,
+          "end": 211,
+          "text": "Ich muss halt ziemlich viel ",
+          "oncoco_leaf": "CL-IF-AO-*-Ext-*",
+          "oncoco_score": 0.9804,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 211,
+          "end": 283,
+          "text": "-machen – einkaufen, kochen und so, weil sonst halt keiner dran denkt.  ",
+          "oncoco_leaf": "CL-IF-ACP-*-PS-*",
+          "oncoco_score": 0.6916,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 283,
+          "end": 414,
+          "text": "Meine Eltern sind nicht schlimm-oder so, aber manchmal hab ich das Gefühl, dass ich mich um sie kümmern muss, anstatt andersrum... ",
+          "oncoco_leaf": "CL-IF-ACP-*-PD-*",
+          "oncoco_score": 0.7626,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 414,
+          "end": 444,
+          "text": "vor allem in letzter Zeit :// ",
+          "oncoco_leaf": "CL-IF-ACP-*-PD-*",
+          "oncoco_score": 0.4501,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "approval",
+          "ekman": "joy",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 444,
+          "end": 547,
+          "text": "Immer wnen ich jemand mitnehme von der Schule hab ich vorher Angst, dass die da was sagen oder merken. ",
+          "oncoco_leaf": "CL-IF-ACP-*-PS-*",
+          "oncoco_score": 0.8438,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "fear",
+          "ekman": "fear",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 547,
+          "end": 587,
+          "text": "-Vielleicht übertreib ich auch einfach. ",
+          "oncoco_leaf": "CL-IF-ACP-*-Cons-*",
+          "oncoco_score": 0.3768,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 587,
+          "end": 601,
+          "text": "Keine Ahnung… ",
+          "oncoco_leaf": "CL-O-*-*-O-*",
+          "oncoco_score": 0.963,
+          "oncoco_l3": "CL-O",
+          "goemotions_lalk": "confusion",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 601,
+          "end": 649,
+          "text": "kannst du mir die Frage vielleicht beantworten? ",
+          "oncoco_leaf": "CL-IF-ACP-*-Req-*",
+          "oncoco_score": 0.9988,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "confusion",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        }
+      ]
+    },
+    {
+      "message_id": 1,
+      "role": "Beratende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 7,
+          "text": "Hallo! ",
+          "oncoco_leaf": "CO-FA-*-*-*-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CO-FA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 7,
+          "end": 44,
+          "text": "Schön, dass Du Dich bei uns meldest. ",
+          "oncoco_leaf": "CO-FA-*-*-*-*",
+          "oncoco_score": 0.9978,
+          "oncoco_l3": "CO-FA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 44,
+          "end": 141,
+          "text": "-Mein Name ist Rosa und ich würde heute versuchen Dir ein bisschen bei Deinen Fragen zu helfen.  ",
+          "oncoco_leaf": "CO-FA-*-*-*-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CO-FA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 141,
+          "end": 230,
+          "text": "Wie Du schreibst, bist Du Dir nicht sicher, ob die Situation bei Dir Zuhause normal ist. ",
+          "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
+          "oncoco_score": 0.9996,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 230,
+          "end": 568,
+          "text": "Offensichtlich bist Du Dir da nicht so sicher und Du hast auch etwas Angst, was andere, die Du mitbringst zu Deinen Eltern, sagen könnten oder ob Ihnen was auffällt.-Offensichtlich hast Du schon mitbekommen, dass sich die Eltern von Deinen Freunden zum Teil anders verhalten und Deine Freunde nicht so viel im Haushalt übernehmen müssen. ",
+          "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
+          "oncoco_score": 0.9996,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 568,
+          "end": 658,
+          "text": "Dir ist auch aufgefallen, dass sich ihre Eltern mehr um die Kinder kümmern als umgekehrt. ",
+          "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
+          "oncoco_score": 0.9987,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 658,
+          "end": 741,
+          "text": "Das führt dazu, dass Du Dir Fragen stellst und es sich irgendwie komisch anfühlt.  ",
+          "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
+          "oncoco_score": 0.9874,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 741,
+          "end": 853,
+          "text": "Kann das sein?-Leider hast Du nicht geschrieben, wie alt Du bist, was ich aber total spannend finden würde. :-) ",
+          "oncoco_leaf": "CO-O-*-*-UCO-*",
+          "oncoco_score": 0.6716,
+          "oncoco_l3": "CO-O",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 853,
+          "end": 1084,
+          "text": "Klar übernimmt man mit zunehmendem Alter immer mehr Verantwortung, weil man ja auch selbständiger werden will, aber wenn Du auch dafür verantwortlich bist, dass eingekauft und auch gekocht wird, finde ich das schon eher schwierig. ",
+          "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
+          "oncoco_score": 0.5071,
+          "oncoco_l3": "CO-IF-HP",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1084,
+          "end": 1199,
+          "text": "Hast Du eine Idee, warum Deine Eltern das nicht machen oder schaffen?-Vielleicht magst Du mir was dazu schreiben?! ",
+          "oncoco_leaf": "CO-IF-AC-RF-RC-*",
+          "oncoco_score": 0.4726,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1199,
+          "end": 1238,
+          "text": "Das würde mich wirklich interessieren. ",
+          "oncoco_leaf": "CO-IF-HP-*-IEA",
+          "oncoco_score": 0.3071,
+          "oncoco_l3": "CO-IF-HP",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1238,
+          "end": 1430,
+          "text": "Und noch eins, alles was Du hier schreibst, bleibt natürlich unter uns. Denn wir dürfen auch rein rechtlich gar nichts an andere weitergeben.-Würde mich freuen, wenn Du mir nochmal schreibst. ",
+          "oncoco_leaf": "CO-Mod-*-*-*-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CO-Mod",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1430,
+          "end": 1457,
+          "text": "BIs dahin, viele Grüße Rosa",
+          "oncoco_leaf": "CO-FC-*-*-F-*",
+          "oncoco_score": 0.9984,
+          "oncoco_l3": "CO-FC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        }
+      ]
+    },
+    {
+      "message_id": 2,
+      "role": "Ratsuchende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 7,
+          "text": "Hey :) ",
+          "oncoco_leaf": "CL-FB-*-*-*-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CL-FB",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 7,
+          "end": 32,
+          "text": "danke für deine Antwort… ",
+          "oncoco_leaf": "CL-IF-HP-*-PosF-*",
+          "oncoco_score": 0.999,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "gratitude",
+          "ekman": "joy",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 32,
+          "end": 169,
+          "text": "ich bin gerade 15 geworden und ja wie du schon geschrieben hast, seh ich halt, dass es bei meinen Mitschüler*innen echt anders aussieht… ",
+          "oncoco_leaf": "CL-E-*-*-PT-*",
+          "oncoco_score": 0.5295,
+          "oncoco_l3": "CL-E",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 169,
+          "end": 232,
+          "text": "also die helfen natürlich auch mit zuhause, aber halt nicht so…",
+          "oncoco_leaf": "CL-IF-ACP-*-FPA-*",
+          "oncoco_score": 0.7064,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        }
+      ]
+    },
+    {
+      "message_id": 3,
+      "role": "Ratsuchende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 84,
+          "text": "Also vielleicht liegts daran, dass meine Eltern jetzt wieder bisschen mehr trinken… ",
+          "oncoco_leaf": "CL-IF-ACP-*-PD-*",
+          "oncoco_score": 0.6384,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        },
+        {
+          "start": 84,
+          "end": 224,
+          "text": "also jetzt nicht so krass, dass die so gar nichts mehr mitbekommen oder so, aber ist schon wieder bisschen mehr geworden die letzte Zeit… :/",
+          "oncoco_leaf": "CL-IF-ACP-*-PD-*",
+          "oncoco_score": 0.9979,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        }
+      ]
+    },
+    {
+      "message_id": 4,
+      "role": "Ratsuchende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 185,
+          "text": "Mir gegenüber verhalten die sich auch ok, also die schlagen mich nicht oder so, aber haben irgendwie kein so Zeitgefühl mehr und vergessen eben voll oft Sachen, die ich dann machen muss",
+          "oncoco_leaf": "CL-IF-ACP-*-PD-*",
+          "oncoco_score": 0.9822,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": false,
+          "is_cl": true
+        }
+      ]
+    },
+    {
+      "message_id": 5,
+      "role": "Ratsuchende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 56,
+          "text": "Was würdest du denn sagen ist zu viel Alkohol so am Tag?",
+          "oncoco_leaf": "CL-IF-ACP-*-Req-*",
+          "oncoco_score": 0.999,
+          "oncoco_l3": "CL-IF",
+          "goemotions_lalk": "curiosity",
+          "ekman": "surprise",
+          "is_co": false,
+          "is_cl": true
+        }
+      ]
+    },
+    {
+      "message_id": 6,
+      "role": "Beratende",
+      "spans": [
+        {
+          "start": 0,
+          "end": 7,
+          "text": "Hallo, ",
+          "oncoco_leaf": "CO-FA-*-*-*-*",
+          "oncoco_score": 0.9994,
+          "oncoco_l3": "CO-FA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 7,
+          "end": 50,
+          "text": "-schön, dass Du Dich wieder gemeldet hast. ",
+          "oncoco_leaf": "CO-FA-*-*-*-*",
+          "oncoco_score": 0.6061,
+          "oncoco_l3": "CO-FA",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 50,
+          "end": 126,
+          "text": "Du denkst ja schon länger über den Alkoholkonsum Deiner Elter nach richtig? ",
+          "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
+          "oncoco_score": 0.9969,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 126,
+          "end": 198,
+          "text": "Logisch, dass Du Dich fragst, wieviel zu trinken eigentlich normal ist. ",
+          "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
+          "oncoco_score": 0.9989,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 198,
+          "end": 573,
+          "text": "Ich sage mal so, es gibt wissenschaftliche Empfehlungen, wieviel Mann oder Frau maximal trinken sollte, ohne dass es gesundheitlich problematisch ist.-Bis 2023 lag die Empfehlung der Deutschen Hauptstelle für Suchtfragen bei 12 g (ein Glas Bier 0,3 L) reinem Alkohol pro Tag für Frauen und 24 g (z. B. 2 Glas Bier 0,5 L, bei 5 Vol. -%) für Männer bei nicht täglichem Konsum. ",
+          "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
+          "oncoco_score": 0.9316,
+          "oncoco_l3": "CO-IF-HP",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 573,
+          "end": 1099,
+          "text": "Inzwischen weiß man aber, dass auch schon kleinste Mengen an Alkohol schädlich sind und es besser wäre so gut wie ganz auf Alkohol zu verzichten.-Es ist auf jeden Fall schwierig, wenn Deine Eltern täglich trinken, vor allem, wenn sie dann nicht mehr in der Lage sind sich um bestimmte Dinge zu kümmern. Augenblicklich übernimmst Du dann viel Verantwortung, da Du  nicht möchtest, dass ein schlechter Eindruck nach außen entsteht. Du versuchst Deine Familie, Deine Eltern zu schützen, weil Du spürst, dass etwas nicht stimmt.  ",
+          "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
+          "oncoco_score": 0.999,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1099,
+          "end": 1133,
+          "text": "- Du darfst Deinem Gefühl trauen. ",
+          "oncoco_leaf": "CO-IF-HP-*-PP-IA",
+          "oncoco_score": 0.2251,
+          "oncoco_l3": "CO-IF-HP",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1133,
+          "end": 1179,
+          "text": "-Gut finde ich, dass sie Dich nicht schlagen. ",
+          "oncoco_leaf": "CO-IF-Mot-*-ITA-*",
+          "oncoco_score": 0.61,
+          "oncoco_l3": "CO-IF-Mot",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1179,
+          "end": 1217,
+          "text": "Trotzdem ist die Situation schwierig. ",
+          "oncoco_leaf": "CO-IF-HP-*-IEA",
+          "oncoco_score": 0.3767,
+          "oncoco_l3": "CO-IF-HP",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1217,
+          "end": 1309,
+          "text": "Was genau vergessen Deine Eltern denn, wenn sie betrunken sind?-Magst Du mir das schreiben? ",
+          "oncoco_leaf": "CO-IF-AC-RF-RPA-*",
+          "oncoco_score": 0.5283,
+          "oncoco_l3": "CO-IF-AC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        },
+        {
+          "start": 1309,
+          "end": 1327,
+          "text": "Viele Grüße Rosa  ",
+          "oncoco_leaf": "CO-FC-*-*-F-*",
+          "oncoco_score": 0.999,
+          "oncoco_l3": "CO-FC",
+          "goemotions_lalk": "neutral",
+          "ekman": "neutral",
+          "is_co": true,
+          "is_cl": false
+        }
+      ]
+    }
+  ]
+}

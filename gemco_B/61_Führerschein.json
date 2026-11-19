@@ -1,0 +1,43 @@
+{
+  "conversation_id": 61,
+  "subject": "Führerschein",
+  "subcorpus": "gemco_B",
+  "messages": [
+    {
+      "message_id": 0,
+      "role": "Ratsuchende",
+      "timestamp": "29.03.2022 12:44",
+      "content": "Hallo, kein Plan, ob ihr mir hier helfen könnt, aber ich hab noch nicht so lange meinen Führerschein und wurde letztens von der Polizei angehalten. Ich hab halt die Tage vorher auf so ner Party bisschen gekifft. Meine Eltern stressen jetzt rum und meinten ich soll gucken, dass ich mit wem rede damit das besser wird. Wie lange kann man Weed nachweisen und muss ich jetzt irgendwie so eine MPU oder so machen? Kann man da irgendwas machen ? -Lars -"
+    },
+    {
+      "message_id": 1,
+      "role": "Beratende",
+      "timestamp": "03.04.2022 14:41",
+      "content": "Hallo Lars,-schön das du dich ans uns gewendet hast und deine Fragen schilderst. Ich bin Carsten Kremer und arbeite an einer Suchtberatungsstelle. Gerne kann ich dir mein Wissen zur Verfügung stellen. -Grundsätzlich ist ein einmaliges Erwischen im Straßenverkehr abhängig von der Menge an THC die durch eine Probe nachgewiesen wird. Beim ersten Vorfall gibt es 500€ + 2 Punkte in Flensburg + 1 Monat Fahrverbot. Das fällt dann an, wenn der Grenzwert von 3,5ng THC pro Milliliter Blutserum überschritten ist. -Die Nachweisdauer von Cannabis hängt stark von der Menge an Cannabis an die du in der letzten Zeit konsumiert hast. Wenn du über längeren Zeitraum regelmäßig konsumiert hast, wirst du auch länger noch positiv bei Test auftauchen. -Eine MPU musst du bei einem einzelnen Vorfall noch nicht machen, es sei denn es gab schon in der Vergangenheit Auffälligkeiten. -Wenn du was machen willst stehen dir viele Möglichkeiten offen. Um dich aber besser beraten zu können wäre es schön, wenn ich noch einige zusätzliche Informationen erhalten würde:-Wurdest du schon mal von der Polizei erwischt oder war es das erste mal? Wie sieht aktuell dein Konsum hinsichtlich Häufigkeit und Menge aus?\n\nViele Grüße und ein schönes Wochenende!\n\nCarsten Kremer"
+    },
+    {
+      "message_id": 2,
+      "role": "Ratsuchende",
+      "timestamp": "07.04.2022 21:07",
+      "content": "Hi Carsten! Danke für die Infos erstmal und bleibt das Gespräch unter uns oder muss ich Angst vor den Bullen jetzt kriegen? -Joar will halt vor allem meinen Führerschein so behalten. Wär glaub ich gut für meine Zukunft und so... Ich wurde einmal mit Drogen auf nem E-Roller angehalten. Ist aber schon ein Jahr her oder so. Ich kiffe halt so an Wochenenden auf Partys mit meinen Freunden. Keine Ahnung so 2-3 Joints am Wochenende denke ich. -Lars"
+    },
+    {
+      "message_id": 3,
+      "role": "Beratende",
+      "timestamp": "08.04.2022 16:18",
+      "content": "Hallo Lars,-hinsichtlich der Bullen kann ich dich absolut beruhigen! Wir in der Sucht/Drogenberatung haben zum einen eine Schweigepflicht (wir dürfen von uns aus nichts sagen) zum anderen eine Zeugnisverweigerungsrecht (wenn du nicht willst dass ich aussage darf ich nicht aussagen). Bist also hier auf der sicheren Seite. Einzig bei Fremd- und Selbstgefährdung müssen wir handeln, das ist rechtlich klar geregelt.-Hinsichtlich einer möglichen MPU könntest du auch Akteneinsicht bei der Verkehrsbehörde auf dem Landratsamt beantragen. Kostet dich zwar etwas, aber auf dern anderen Seite wüsstest du dann klar, was in deiner Führerscheinakte hinsichtlich deines Konsums vermerkt ist.-Hast du denn das Gefühl, dass du deinen Konsum im Griff hast?-Was würden denn deine Eltern sagen, wenn ich Ihnen diese Frage stellen würde?-Hinsichtlich des Führerscheins gibt es beim Cannabiskonsum eigentlich nur eine klare Aussage: Nicht zu kiffen. Selbst als Gelegenheitskiffer, nur am Wochenende, riskiert man bis Mitte der Woche bei einer Kontrolle die 3,5 Nanogramm THC-Grenze zu reißen. Dazu folgt dann der Eintrag in Flensburg, Geldbuße und das einmonatige Fahrverbot. Leider gibt es aktuell auch noch keine Test die dir sagen können, ob du unter der Grenze bist und somit gefahrlos am Straßenverkehr teilnehmen kannst. Wenn du hier ganz sicher sein willst, müsstest du ein oder 2 Wochen nach dem Konsum auf die Teilnahme am Straßenverkehr verzichten.\n\nGrüße-Carsten-"
+    },
+    {
+      "message_id": 4,
+      "role": "Ratsuchende",
+      "timestamp": "08.04.2022 16:33",
+      "content": "Hallo Carsten, cool von dir danke. Wie läuft denn so das mit Akteneinsicht? Wo muss ich mich da melden und geht das nur mit meinen Eltern? Und wie teuer ist das? Und was bringt mir das wenn ich das genau weiß ? Kann man da dann was drehen oder bin ich dann nur schneller als die Post von der Polizei? Joar würde schon sagen, dass eigentlich alles cool ist. Also gehört halt einfach zur Party und zum chillen mit meinen Freunden dazu. Bockt halt mehr als nicht bekifft da rumzuhacken... Meine Eltern waren eigentlich immer cool damit. Erst seit der Kontrolle stressen die bisschen. Ich solle überlegen ob ich das so weiter machen will oder so ein quatsch. Glaub die meinen wegen Gesundheit und Zukunft und so. Aber kein Plan so richtig. Wie viele Joints könnte ich denn am Wochenende rauchen um dann Montag trotzdem Entspannt zur Schule fahren zu können ?-Grüße -Lars"
+    },
+    {
+      "message_id": 5,
+      "role": "Beratende",
+      "timestamp": "20.04.2022 13:58",
+      "content": "Hallo Lars,-Akteneinsicht ist von Landkreis zu Landkreis unterschiedlich. Hier im Landkreis Borken kann man das online per mail beantragen. Nach Zahlen einer Gebühr (bei uns um die 18€) erhält man einen Link unter dem man die digitalisierte Führerscheinakte einsehen kann. -Da du schon ein Führerschein hast, hast du auch eine eigene Akte und kannst diese ohne deine Eltern anfordern. -Der Nutzen ist der, dass du dann eine Ahnung hast, was die Polizei der Führerscheinstelle mitgeteilt hat. Hat diese überhaupt was mitgeteilt? Wenn ja, mit welchem THC Wert etc. Drehen kannst du da leider überhaupt nichts mehr. Auch bekommst du in der Regel von der Polizei eigentlich keine Post mehr, wenn dann von der Staatsanwaltschaft. Aber dann eigentlich nur wenn das Verfahren vor Gericht kommt, du ein Bußgeldbescheid erhältst oder wenn das Verfahren eingestellt wird. -Ich kann nachvollziehen, dass sich deine Eltern Sorgen um dich machen. Aus unsere Erfahrung ist wichtig, dass du weiterhin mit deinen Eltern im Kontakt bist und ihre Sorgen (wenn machbar) ernst nimmst.\n\nHinsichtlich des Konsums und der Nüchternheit gibt es keine klare Regeln. Anders wie bei Alkohol, kann der THC Abbau nicht allgemein auf ein Abbauwert pro Stunde festgelegt werden. Daher ist es ohne Labor Kontrolle nicht möglich zu sagen, wann du unter den 3,5ng Wert fällst. Was sicher ist, wenn du am Samstag konsumiert hast, bist du am Montag zu ca. 90% über dem Wert. Erst so ab Mittwoch müsste der Wert drunter sein. Konsumierst du auch unter der Woche regelmäßig, wirst du wahrscheinlich ohne längere Konsumpause nicht unter den Grenzwert rutschen. Aber um das rechtlich ganz sicher sagen zu können, müsstest du letztlich vor jeder Teilnahme am Straßenverkehr einen Urintest machen...-Vom Rausch her geht man davon aus, dass nach 8-12 Stunden nach dem letzten Konsum keinerlei Rauschzustände mehr nachweisbar sind und man als nüchtern gilt. Nur leider eben nicht für die Straßenverkehrsverordnung...-Grüße-Carsten-"
+    }
+  ]
+}

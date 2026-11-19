@@ -1,0 +1,37 @@
+{
+  "conversation_id": 81,
+  "subject": "Führerschein",
+  "subcorpus": "gemco_B",
+  "messages": [
+    {
+      "message_id": 0,
+      "role": "Ratsuchende",
+      "timestamp": "05.11.2023 18:12",
+      "content": "Hallo,-ich wurde letzens bei einer Kontrolle rausgezogen. Eh voll unnötig! Und dann auch noch nen Drogentest.-Ich war nicht high, aber ich kiff halt schon hin und wieder.-Also ich bin halt noch in der Probezeit und ich hab so das Gefühl, dass ich jetzt richtig am Arsch bin.-Bisher kam noch nichts von der Polizei.-Die Frage ist jetzt also wie gut stehen meine Chancen, dass ich den Lappen doch behalten kann?-Oder ob ich jetzt insgesamt noch irgendwas machen kann.-Vielleicht könnt ihr mir helfen.-Marco"
+    },
+    {
+      "message_id": 1,
+      "role": "Beratende",
+      "timestamp": "07.11.2023 14:35",
+      "content": "Hallo Marco,-danke für deine Nachricht und dass du dich mit deinem Anliegen an uns wendest.-Die Erfahrung, die du beschreibst – eine Kontrolle mit Drogentest während der Probezeit – kann verunsichern und ist nachvollziehbar belastend. Besonders wenn der Führerschein auf dem Spiel steht, ist es absolut verständlich, dass du dir jetzt Gedanken machst.-Grundsätzlich gilt: Auch, wenn du beim Fahren nicht unter Einfluss standest, kann bereits der gelegentliche Konsum von Cannabis Auswirkungen auf einen Drogentest haben. -Wie es konkret weitergeht, hängt von mehreren Faktoren ab:-•\tOb THC oder Abbauprodukte im Blut nachgewiesen wurden (und in welcher Höhe),-•\tOb es sich um eine erstmalige Auffälligkeit handelt,-•\tOb Hinweise auf regelmäßigen Konsum oder Mischkonsum (z. B. mit Alkohol) bestehen,-•\tUnd welche weiteren Angaben du selbst gemacht hast.-Was du jetzt tun kannst:-•\tRuhe bewahren und abwarten, ob Post von der Polizei oder Führerscheinstelle kommt.-•\tRechtliche Beratung suchen.-•\tDu kannst bereits jetzt freiwillig regelmäßigen Kontakt zu einer Beratungsstelle aufnehmen (wie du es ja gerade machst), was in einem späteren Verfahren auch positiv gewertet werden kann.-•\tWenn du den Konsum reduzieren oder beenden möchtest, unterstützen wir dich natürlich auch gern dabei.-Für weitere Fragen stehen wir dir gerne zur Verfügung. Die Entscheidung, ob und wann du darauf zurückkommen möchtest, liegt ganz bei dir.-Viele Grüße-Roman Böttcher"
+    },
+    {
+      "message_id": 2,
+      "role": "Ratsuchende",
+      "timestamp": "13.11.2023 13:13",
+      "content": "Hey Roman,\n\nalso es war meine erste Auffälligkeit. -Sonst hatte ich bisher noch nichts mit der Polizei zu tun.-Ein Brief oder ähnliches ist immer noch nicht angekommen.-Vielleicht war ich ja wirklich under der Grenze?-Wie lang dauert so was im normalfall?-Bekomme ich auch eine Nachricht, wenn ich drunter war?\n\nBeste Grüße-Marco"
+    },
+    {
+      "message_id": 3,
+      "role": "Beratende",
+      "timestamp": "15.11.2023 17:43",
+      "content": "Hi Marco,\n\ndanke für deine Nachricht. Gut, dass du dich meldest und dranbleibst.\n\nWenn bei der Kontrolle ein Urin- oder Bluttest gemacht wurde, kann es ein paar Wochen dauern, bis Ergebnisse vorliegen. Wenn du unter dem Grenzwert lagst, kann es sein, dass du nichts mehr hörst – ganz sicher weiß man das aber erst, wenn etwas kommt oder genug Zeit vergangen ist.\n\nDa es deine erste Auffälligkeit war, stehen die Chancen grundsätzlich besser. Trotzdem ist es sinnvoll, die Situation zum Anlass zu nehmen und mal zu schauen: Wann greifst du eigentlich zum Kiffen – eher aus Gewohnheit, zur Entspannung, gegen Stress? Gibt es Situationen, in denen du merkst, dass es dir schwerfällt, darauf zu verzichten?\n\nViele Grüße-Roman"
+    },
+    {
+      "message_id": 4,
+      "role": "Ratsuchende",
+      "timestamp": "20.11.2023 17:08",
+      "content": "Hi Severin,\n\nalso Kiffen tu ich nur zum Spaß mit meinen Kumpels.-Das gehört für mich schon irgendwo momentan einfach bisschen dazu.-Macht halt wie gesagt Spaß.-Die Frage die ich mir jetzt noch stelle ist, wie kann ich Kiffen und Führerschein am besten kombinieren?-Gibt es hier Empfehlungen wie ich auf der sicheren Seite bin mit dem Grenzwert ohne das Kiffen komplett wegzulassen?\n\nGruß -Marco"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "conversation_id": 60,
+  "subject": "Eine Frage",
+  "subcorpus": "gemco_B",
+  "messages": [
+    {
+      "message_id": 0,
+      "role": "Ratsuchende",
+      "timestamp": "11.11.2021 12:38",
+      "content": "Hey :)-ich bin mir nicht sicher, ob das hier überhaupt der richtige Ort ist, aber ich wollte mal was fragen… -also, woran merkt man eigentlich, ob zu Hause was nicht mehr normal ist? Ich muss halt ziemlich viel -machen – einkaufen, kochen und so, weil sonst halt keiner dran denkt.  Meine Eltern sind nicht schlimm-oder so, aber manchmal hab ich das Gefühl, dass ich mich um sie kümmern muss, anstatt andersrum... vor allem in letzter Zeit :// Immer wnen ich jemand mitnehme von der Schule hab ich vorher Angst, dass die da was sagen oder merken. -Vielleicht übertreib ich auch einfach. Keine Ahnung… kannst du mir die Frage vielleicht beantworten? :)-"
+    },
+    {
+      "message_id": 1,
+      "role": "Beratende",
+      "timestamp": "23.11.2021 11:51",
+      "content": "Hallo! Schön, dass Du Dich bei uns meldest. -Mein Name ist Rosa und ich würde heute versuchen Dir ein bisschen bei Deinen Fragen zu helfen.  Wie Du schreibst, bist Du Dir nicht sicher, ob die Situation bei Dir Zuhause normal ist. Offensichtlich bist Du Dir da nicht so sicher und Du hast auch etwas Angst, was andere, die Du mitbringst zu Deinen Eltern, sagen könnten oder ob Ihnen was auffällt.-Offensichtlich hast Du schon mitbekommen, dass sich die Eltern von Deinen Freunden zum Teil anders verhalten und Deine Freunde nicht so viel im Haushalt übernehmen müssen. Dir ist auch aufgefallen, dass sich ihre Eltern mehr um die Kinder kümmern als umgekehrt. Das führt dazu, dass Du Dir Fragen stellst und es sich irgendwie komisch anfühlt.  Kann das sein?-Leider hast Du nicht geschrieben, wie alt Du bist, was ich aber total spannend finden würde. :-) Klar übernimmt man mit zunehmendem Alter immer mehr Verantwortung, weil man ja auch selbständiger werden will, aber wenn Du auch dafür verantwortlich bist, dass eingekauft und auch gekocht wird, finde ich das schon eher schwierig. Hast Du eine Idee, warum Deine Eltern das nicht machen oder schaffen?-Vielleicht magst Du mir was dazu schreiben?! Das würde mich wirklich interessieren. Und noch eins, alles was Du hier schreibst, bleibt natürlich unter uns. Denn wir dürfen auch rein rechtlich gar nichts an andere weitergeben.-Würde mich freuen, wenn Du mir nochmal schreibst. BIs dahin, viele Grüße Rosa"
+    },
+    {
+      "message_id": 2,
+      "role": "Ratsuchende",
+      "timestamp": "27.11.2021 21:10",
+      "content": "Hey :) danke für deine Antwort… ich bin gerade 15 geworden und ja wie du schon geschrieben hast, seh ich halt, dass es bei meinen Mitschüler*innen echt anders aussieht… also die helfen natürlich auch mit zuhause, aber halt nicht so…"
+    },
+    {
+      "message_id": 3,
+      "role": "Ratsuchende",
+      "timestamp": "27.11.2021 21:11",
+      "content": "Also vielleicht liegts daran, dass meine Eltern jetzt wieder bisschen mehr trinken… also jetzt nicht so krass, dass die so gar nichts mehr mitbekommen oder so, aber ist schon wieder bisschen mehr geworden die letzte Zeit… :/"
+    },
+    {
+      "message_id": 4,
+      "role": "Ratsuchende",
+      "timestamp": "27.11.2021 21:13",
+      "content": "Mir gegenüber verhalten die sich auch ok, also die schlagen mich nicht oder so, aber haben irgendwie kein so Zeitgefühl mehr und vergessen eben voll oft Sachen, die ich dann machen muss"
+    },
+    {
+      "message_id": 5,
+      "role": "Ratsuchende",
+      "timestamp": "27.11.2021 21:13",
+      "content": "Was würdest du denn sagen ist zu viel Alkohol so am Tag?"
+    },
+    {
+      "message_id": 6,
+      "role": "Beratende",
+      "timestamp": "11.12.2021 15:39",
+      "content": "Hallo, -schön, dass Du Dich wieder gemeldet hast. Du denkst ja schon länger über den Alkoholkonsum Deiner Elter nach richtig? Logisch, dass Du Dich fragst, wieviel zu trinken eigentlich normal ist. Ich sage mal so, es gibt wissenschaftliche Empfehlungen, wieviel Mann oder Frau maximal trinken sollte, ohne dass es gesundheitlich problematisch ist.-Bis 2023 lag die Empfehlung der Deutschen Hauptstelle für Suchtfragen bei 12 g (ein Glas Bier 0,3 L) reinem Alkohol pro Tag für Frauen und 24 g (z. B. 2 Glas Bier 0,5 L, bei 5 Vol. -%) für Männer bei nicht täglichem Konsum. Inzwischen weiß man aber, dass auch schon kleinste Mengen an Alkohol schädlich sind und es besser wäre so gut wie ganz auf Alkohol zu verzichten.-Es ist auf jeden Fall schwierig, wenn Deine Eltern täglich trinken, vor allem, wenn sie dann nicht mehr in der Lage sind sich um bestimmte Dinge zu kümmern. Augenblicklich übernimmst Du dann viel Verantwortung, da Du  nicht möchtest, dass ein schlechter Eindruck nach außen entsteht. Du versuchst Deine Familie, Deine Eltern zu schützen, weil Du spürst, dass etwas nicht stimmt.  - Du darfst Deinem Gefühl trauen. -Gut finde ich, dass sie Dich nicht schlagen. Trotzdem ist die Situation schwierig. Was genau vergessen Deine Eltern denn, wenn sie betrunken sind?-Magst Du mir das schreiben? Viele Grüße Rosa  -"
+    }
+  ]
+}

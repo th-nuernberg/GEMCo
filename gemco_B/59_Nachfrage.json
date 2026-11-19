@@ -1,0 +1,37 @@
+{
+  "conversation_id": 59,
+  "subject": "Nachfrage",
+  "subcorpus": "gemco_B",
+  "messages": [
+    {
+      "message_id": 0,
+      "role": "Ratsuchende",
+      "timestamp": "22.02.2025 12:37",
+      "content": "Hey :)-Ich bin mir nicht sicher, ob das hier überhaupt der richtige Ort ist, aber ich wollte mal was fragen… -also, woran merkt man eigentlich, ob zu Hause was nicht mehr normal ist? Ich muss halt ziemlich viel -machen – einkaufen, kochen und so, weil sonst halt keiner dran denkt... :/ Meine Eltern sind nicht schlimm -oder so, aber manchmal hab ich das Gefühl, dass ich mich um sie kümmern muss, anstatt andersrum. Immer wnen ich jemand mitnehme von der Schule hab ich vorher Angst, dass die irgendwie was falsches denken könnten und das weitererzählen oder so... -Vielleicht übertreib ich auch einfach. Keine Ahnung… Naja vielleicht kann mir das hier irgendwie beantwortet werden?-"
+    },
+    {
+      "message_id": 1,
+      "role": "Beratende",
+      "timestamp": "03.03.2025 08:08",
+      "content": "Hallo! Danke, dass du dich an mich wendest. Es zeigt, dass du dir Sorgen machst und nach Antworten suchst, was schon ein wichtiger erster Schritt ist. Es ist total verständlich, dass du dich um deine Eltern sorgst und dich manchmal überfordert fühlst, besonders wenn du das Gefühl hast, viel Verantwortung zu tragen.\n\nUm besser zu verstehen, ob bei deinen Eltern etwas nicht mehr normal ist, kannst du auf Veränderungen im Verhalten achten, wie zum Beispiel ungewöhnliche Stimmungsschwankungen, Vernachlässigung von Hygiene oder Haushalt oder Rückzug. Aber es ist auch wichtig zu wissen, dass nicht alles, was anders ist, gleich problematisch sein muss. Manchmal verändern sich Menschen einfach durch Stress oder andere Lebensumstände.\n\nHierbei kann es hilfreich sein, deine eigenen Ressourcen und Stärken zu fördern. Du hast bereits den Mut gezeigt, dich hier zu melden und nach Rat zu fragen – das ist eine große Stärke! Überlege, welche Fähigkeiten du hast, um mit der Situation umzugehen, und entwickle konkrete Handlungsschritte, die auf deinen vorhandenen Fähigkeiten aufbauen. Zum Beispiel könntest du dir kleine Ziele setzen, wie regelmäßig mit einer vertrauten Person zu sprechen oder dir Unterstützung bei bestimmten Aufgaben zu holen. Das stärkt dein Selbstwirksamkeitsempfinden und gibt dir das Gefühl, die Situation aktiv gestalten zu können.\n\nAußerdem kann es hilfreich sein, die Dynamiken innerhalb deiner Familie genauer zu reflektieren. Du könntest dir überlegen, welche Rollen du einnimmst und wie die Rollen deiner Eltern aussehen. Wie beeinflussen eure gegenseitigen Erwartungen das Verhalten aller? Welche wiederkehrenden Muster gibt es? Das kann dir helfen, neue Perspektiven zu entwickeln und vielleicht auch Wege zu finden, wie du dich selbst entlasten kannst."
+    },
+    {
+      "message_id": 2,
+      "role": "Ratsuchende",
+      "timestamp": "04.03.2025 14:49",
+      "content": "Danke für deine Antwort… :) also so Veränderungen hab ich schon bemerkt in letzter Zeit… also das Trinken ist halt bisschen mehr geworden von Beiden, aber weiß nicht, ob das schon als großes Problem zählt :/ ab wann würdest du sagen, ist da ne Grenze überschritten, weiß nicht ob ich da nicht übertreibe? :/ weil du hast ja geschrieben, kann ja auch der Stress sein oder so-"
+    },
+    {
+      "message_id": 3,
+      "role": "Ratsuchende",
+      "timestamp": "04.03.2025 14:51",
+      "content": "Ich überlege mal was ich so für Ziele setzen könnte… kann irgendwie gerade nicht so sagen, was ich da machen könnte… bei vertrauten Personen weiß ich nicht, ob die nicht gleich voll übertreiben mit weiteren Schritten oder so… :/ hab auch nicht so viel Zeit für noch mehr, ist eh schon so stressig gerade"
+    },
+    {
+      "message_id": 4,
+      "role": "Ratsuchende",
+      "timestamp": "04.03.2025 15:00",
+      "content": "Also gerade fühl ich mich eher wie die Mama von meinen Eltern, nicht so als wären die so meine Eltern, verstehst du was ich meine? -Also ich erwarte jetzt nicht so viel von denen, eigentlich nur, dass die halt auch mal was im Haushalt machen, kochen und halt so Eltern Sachen machen…. Aber hab das Gefühl, das nehmen die gar nicht als so deren Aufgabe wahr :/ ist halt eigentlich jeden Tag gleich, die stehen spät auf und machen so worauf die Bock haben und ich komme heim, koche, gehe einkaufen und was halt noch so anfällt"
+    }
+  ]
+}

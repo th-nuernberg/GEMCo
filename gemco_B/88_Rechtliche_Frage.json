@@ -1,0 +1,37 @@
+{
+  "conversation_id": 88,
+  "subject": "Rechtliche Frage",
+  "subcorpus": "gemco_B",
+  "messages": [
+    {
+      "message_id": 0,
+      "role": "Ratsuchende",
+      "timestamp": "20.09.2020 20:01",
+      "content": "Hi, ich hätte da mal eine rechtliche Frage. Ich weiß jetzt nicht ganz ob dies der Richtige Ort dafür ist, aber ich weiß sonst auch nicht wo ich mich melden soll. Wie ist es so wenn man kifft und in der Probezeit in eine Polizei-Kontrolle gerät. Also ich rede nicht vom High Autofahren, sondern wenn man die Tage mal einen gezogen hatte und dann in eine Kontrolle gerät und die Polizei Blut nimmt. Müsste man dann was befürchten, dass der Führerschein genommen wird oder man zur MPU muss?"
+    },
+    {
+      "message_id": 1,
+      "role": "Beratende",
+      "timestamp": "30.09.2020 11:15",
+      "content": "Hallo zurück,-hier ist genau der richtige Ort, um Gedanken, Sorgen oder Fragen zum Thema Suchtmittelkonsum loszuwerden. Ich möchte versuchen, diese zufriedenstellend zu beantworten. Ich bin Frau ... von ... und für digitale Anfragen auf dieser Online-Plattform zuständig.-Rechtlich betrachtet gelten für Führerscheininhaber in der Probezeit besonders strenge Regelungen: Es herrscht ein generelles Cannabisverbot. Verstöße können mit Geldstrafen und notwendigen Aufbauseminaren geahndet werden. Grundsätzlich gilt: Wenn man beim Fahren strafrechtlich in Erscheinung tritt - z.B. bei einem Unfall - kann auch eine MPU angeordnet werden.-Ich kann mit vorstellen, dass dies eine große Zwickmühle für Sie darstellt. Einerseits scheinen Sie manchmal zu kiffen und andererseits wollen Sie den gerade erworbenen Führerschein nicht riskieren. Ein Umgang damit ist sicher nicht ganz einfach?-Gerne können Sie mir noch schreiben, welche Gedanken Ihnen zur Zwickmühle durch den Kopf gehen.-Freundliche Grüße,-Frau ... (die zwar nicht täglich in Ihr Postfach schaut, aber im Laufe der Woche nochmals antworten wird)"
+    },
+    {
+      "message_id": 2,
+      "role": "Ratsuchende",
+      "timestamp": "30.09.2020 13:37",
+      "content": "Hallo,-ja es geht mir darum, dass ich vor beim begleitenden Fahren angehalten wurde, und einen Drogentest durchführen musste. Nun mache ich mir sorgen, dass ich den Führerschein verlieren werde. Aktuell warte ich noch auf das Ergebnis des Bluttests, aber ich war wie gesagt nicht High. Der letzte Konsum vor der Kontrolle lag eine Woche zurück. Also stand ich schon lang nicht mehr unter dem Einfluss. Und ich kiffe auch nur einmal alle ein bis zwei Wochen. Das ist doch auch nichts anderes wie ein Feierabend Bier. Muss ich jetzt wirklich befürchten, dass mir der Schein weggenommen wird?\n\nGrüße Jasper"
+    },
+    {
+      "message_id": 3,
+      "role": "Beratende",
+      "timestamp": "02.10.2020 08:12",
+      "content": "Hallo Jasper,-ich kann nachvollziehen, dass Sie nun befürchten, dass Ihnen der Führerschein entzogen wird. Tatsächlich ist regelmäßiger Cannabiskonsum mehrere Wochen im Blut nachweisbar, so dass der Bluttest vermutlich positiv ausfallen wird - unabhängig davon, ob Sie im Moment der Kontrolle „high“ waren oder nicht.-An der Situation selbst können Sie nun nichts mehr ändern: Sie wurden nach regelmäßigem Cannabisgebrauch im Auto angehalten und warten nun darauf, Ergebnisse schwarz auf weiß zu bekommen. Diese Zeit des ungewissen Wartens stelle ich mir sehr belastend vor. Gibt es jemanden – außer mich -, der von diesen Sorgen weiß? Vielleicht die Person, die beim begleiteten Fahren dabei war?-Außerdem fiel mir auf, dass der Führerschein Ihnen sehr wichtig zu sein scheint. Könnten Sie mir beschreiben, wofür Sie das Auto benötigen?\n\nIch sende Ihnen freundliche Grüße und Kraft für die ungewisse Zeit,\n\nFrau Grundig-"
+    },
+    {
+      "message_id": 4,
+      "role": "Ratsuchende",
+      "timestamp": "06.10.2020 08:26",
+      "content": "Guten Tag,-ja mein Vater war beim begleiteten Fahren dabei, aber bis zu dem Zeitpunkt wusste der nichts vom Konsum. Wirklich reden kann ich mit ihm aber nicht. Er und meine Mutter schieben mir seitdem eher nur Stress und meinen grad die ganze Zeit, dass ich mir die Zukunft verbaue. Und das mit dem voraussichtlichen Führerschein Verlust bestärkt sie in der Meinung. Dabei schreibe ich immer gute Noten, mach in der Schule gut mit und bin auf die kommenden Abiturprüfungen gut vorbereitet. Nur halt hilft mir der Stress, den mir die Eltern gerade schieben, garnicht.\n\nDirekt angewiesen bin ich nicht auf den Schein, aber klar der hat jetzt ne Stange Geld gekostet und wenn ich den noch nicht mal ein Jahr hab ist es auch blöd. Ich kann auch diese Regelung echt nicht nachvollziehen...-Es fühlt sich grad einfach an, als wär drei Seiten unter Beschuss.\n\nGrüße Jasper"
+    }
+  ]
+}
