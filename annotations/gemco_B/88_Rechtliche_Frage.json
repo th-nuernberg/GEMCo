@@ -98,8 +98,8 @@
         },
         {
           "start": 182,
-          "end": 199,
-          "text": "Ich bin Frau ... ",
+          "end": 203,
+          "text": "Ich bin Frau Grundig ",
           "oncoco_leaf": "CO-IF-AC-RF-RPD-*",
           "oncoco_score": 0.0002,
           "oncoco_l3": "CO-IF-AC",
@@ -109,9 +109,9 @@
           "is_cl": false
         },
         {
-          "start": 199,
-          "end": 207,
-          "text": "von ... ",
+          "start": 203,
+          "end": 220,
+          "text": "vom Familiennetz ",
           "oncoco_leaf": "CO-FA-*-*-*-*",
           "oncoco_score": 0.6086,
           "oncoco_l3": "CO-FA",
@@ -121,8 +121,8 @@
           "is_cl": false
         },
         {
-          "start": 207,
-          "end": 371,
+          "start": 220,
+          "end": 384,
           "text": "und für digitale Anfragen auf dieser Online-Plattform zuständig.-Rechtlich betrachtet gelten für Führerscheininhaber in der Probezeit besonders strenge Regelungen: ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.4886,
@@ -133,8 +133,8 @@
           "is_cl": false
         },
         {
-          "start": 371,
-          "end": 414,
+          "start": 384,
+          "end": 427,
           "text": "Es herrscht ein generelles Cannabisverbot. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.9637,
@@ -145,8 +145,8 @@
           "is_cl": false
         },
         {
-          "start": 414,
-          "end": 495,
+          "start": 427,
+          "end": 508,
           "text": "Verstöße können mit Geldstrafen und notwendigen Aufbauseminaren geahndet werden. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.9923,
@@ -157,9 +157,9 @@
           "is_cl": false
         },
         {
-          "start": 495,
-          "end": 1007,
-          "text": "Grundsätzlich gilt: Wenn man beim Fahren strafrechtlich in Erscheinung tritt - z.B. bei einem Unfall - kann auch eine MPU angeordnet werden.-Ich kann mit vorstellen, dass dies eine große Zwickmühle für Sie darstellt. Einerseits scheinen Sie manchmal zu kiffen und andererseits wollen Sie den gerade erworbenen Führerschein nicht riskieren. Ein Umgang damit ist sicher nicht ganz einfach?-Gerne können Sie mir noch schreiben, welche Gedanken Ihnen zur Zwickmühle durch den Kopf gehen.-Freundliche Grüße,-Frau ... ",
+          "start": 508,
+          "end": 1024,
+          "text": "Grundsätzlich gilt: Wenn man beim Fahren strafrechtlich in Erscheinung tritt - z.B. bei einem Unfall - kann auch eine MPU angeordnet werden.-Ich kann mit vorstellen, dass dies eine große Zwickmühle für Sie darstellt. Einerseits scheinen Sie manchmal zu kiffen und andererseits wollen Sie den gerade erworbenen Führerschein nicht riskieren. Ein Umgang damit ist sicher nicht ganz einfach?-Gerne können Sie mir noch schreiben, welche Gedanken Ihnen zur Zwickmühle durch den Kopf gehen.-Freundliche Grüße,-Frau Grundig ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9985,
           "oncoco_l3": "CO-IF-AC",
@@ -169,8 +169,8 @@
           "is_cl": false
         },
         {
-          "start": 1007,
-          "end": 1103,
+          "start": 1024,
+          "end": 1120,
           "text": "(die zwar nicht täglich in Ihr Postfach schaut, aber im Laufe der Woche nochmals antworten wird)",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9989,
