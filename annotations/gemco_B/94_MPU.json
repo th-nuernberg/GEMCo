@@ -110,8 +110,8 @@
         },
         {
           "start": 44,
-          "end": 172,
-          "text": "Mein Name ist Caroline Mahle und ich arbeite schon lange in der Drogenberatung und jetzt auch für die Peters-Stiftung Beratung. ",
+          "end": 176,
+          "text": "Mein Name ist Caroline Mahle und ich arbeite schon lange in der Drogenberatung und jetzt auch für die Beratung der Peters-Stiftung. ",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.0006,
           "oncoco_l3": "CO-O",
@@ -121,8 +121,8 @@
           "is_cl": false
         },
         {
-          "start": 172,
-          "end": 289,
+          "start": 176,
+          "end": 293,
           "text": "Hier können wir übrigens ganz offen reden, ich unterliege der Schweigepflicht und werde keinerlei Infos weitergeben. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9995,
@@ -133,8 +133,8 @@
           "is_cl": false
         },
         {
-          "start": 289,
-          "end": 340,
+          "start": 293,
+          "end": 344,
           "text": "Ich hoffe, es ist okay für Dich, wenn ich Du sage… ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.901,
@@ -145,8 +145,8 @@
           "is_cl": false
         },
         {
-          "start": 340,
-          "end": 394,
+          "start": 344,
+          "end": 398,
           "text": "umgekehrt darfst Du das natürlich sehr gerne auch tun!",
           "oncoco_leaf": "CO-FC-*-*-OPR-*",
           "oncoco_score": 0.839,
@@ -157,8 +157,8 @@
           "is_cl": false
         },
         {
-          "start": 396,
-          "end": 514,
+          "start": 400,
+          "end": 518,
           "text": "Erstmal finde ich es super, dass Du dich meldest, um dich hier beraten zu lassen, ob jetzt eine MPU droht oder nicht. ",
           "oncoco_leaf": "CO-IF-Mot-*-ITA-*",
           "oncoco_score": 0.9954,
@@ -169,8 +169,8 @@
           "is_cl": false
         },
         {
-          "start": 514,
-          "end": 626,
+          "start": 518,
+          "end": 630,
           "text": "Eine MPU ist eine teure Angelegenheit und wenn man unvorbereitet hingeht, wird es ganz schnell noch viel teurer…",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.6448,
@@ -181,8 +181,8 @@
           "is_cl": false
         },
         {
-          "start": 628,
-          "end": 739,
+          "start": 632,
+          "end": 743,
           "text": "Es ist aber nicht ganz leicht, Deine Frage zu beantworten, solange man nicht weiß, wie hoch Deine Werte waren. ",
           "oncoco_leaf": "CO-IF-HP-*-IEA",
           "oncoco_score": 0.5331,
@@ -193,8 +193,8 @@
           "is_cl": false
         },
         {
-          "start": 739,
-          "end": 817,
+          "start": 743,
+          "end": 821,
           "text": "Davon hängt nämlich ab, ob es Folgen für Deinen Führerschein hat, oder nicht. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.9616,
@@ -205,8 +205,8 @@
           "is_cl": false
         },
         {
-          "start": 817,
-          "end": 937,
+          "start": 821,
+          "end": 941,
           "text": "Wenn Du regelmäßig konsumierst, bleibt Cannabis im Urin auch länger nachweisbar, als wenn Du nur einmalig gekifft hast. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.986,
@@ -217,8 +217,8 @@
           "is_cl": false
         },
         {
-          "start": 937,
-          "end": 1007,
+          "start": 941,
+          "end": 1011,
           "text": "Wie viel Zeit war denn vergangen, zwischen dem Konsum und dem Fahren? ",
           "oncoco_leaf": "CO-IF-AC-RF-RTP-*",
           "oncoco_score": 0.3576,
@@ -229,8 +229,8 @@
           "is_cl": false
         },
         {
-          "start": 1007,
-          "end": 1065,
+          "start": 1011,
+          "end": 1069,
           "text": "Hast Du neben Cannabis auch Alkohol konsumiert an dem Tag?",
           "oncoco_leaf": "CO-IF-AC-RF-RLS-H",
           "oncoco_score": 0.9993,
@@ -241,8 +241,8 @@
           "is_cl": false
         },
         {
-          "start": 1067,
-          "end": 1153,
+          "start": 1071,
+          "end": 1157,
           "text": "Vielleicht magst Du mir ja noch ein bisschen mehr erzählen über die Polizeikontrolle. ",
           "oncoco_leaf": "CO-IF-AC-RF-RC-*",
           "oncoco_score": 0.9976,
@@ -253,8 +253,8 @@
           "is_cl": false
         },
         {
-          "start": 1153,
-          "end": 1210,
+          "start": 1157,
+          "end": 1214,
           "text": "Wurde da ein Urinscreening oder ein Schweißtest gemacht? ",
           "oncoco_leaf": "CO-IF-AC-RF-RLS-H",
           "oncoco_score": 0.9992,
@@ -265,8 +265,8 @@
           "is_cl": false
         },
         {
-          "start": 1210,
-          "end": 1260,
+          "start": 1214,
+          "end": 1264,
           "text": "Musstest Du mit aufs Revier zu einer Blutabnahme? ",
           "oncoco_leaf": "CO-IF-AC-RF-RLS-H",
           "oncoco_score": 0.9985,
@@ -277,8 +277,8 @@
           "is_cl": false
         },
         {
-          "start": 1260,
-          "end": 1348,
+          "start": 1264,
+          "end": 1352,
           "text": "Das ist wichtig, um zu beurteilen, ob der Vorfall Konsequenzen für den Führerschein hat.",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.6715,
@@ -289,8 +289,8 @@
           "is_cl": false
         },
         {
-          "start": 1350,
-          "end": 1446,
+          "start": 1354,
+          "end": 1450,
           "text": "Ich würde Dir gerne weiterhelfen, aber Du merkst, ich brauche noch ein paar mehr Infos von Dir. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9976,
@@ -301,8 +301,8 @@
           "is_cl": false
         },
         {
-          "start": 1446,
-          "end": 1543,
+          "start": 1450,
+          "end": 1547,
           "text": "-Schreib mir also gerne wieder und ich versuche Dir schnellstmöglich zu antworten!-Caroline Mahle",
           "oncoco_leaf": "CO-FC-*-*-OPR-*",
           "oncoco_score": 0.9931,
@@ -915,7 +915,7 @@
         {
           "start": 521,
           "end": 654,
-          "text": "Das Ganze ist ja nun schon 5 Wochen her und bisher hast Du nichts gehört, es kann also gut sein, dass Dein Wert unter der Grenze war.",
+          "text": "Das Ganze ist ja nun schon 2 Wochen her und bisher hast Du nichts gehört, es kann also gut sein, dass Dein Wert unter der Grenze war.",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9992,
           "oncoco_l3": "CO-IF-AC",
@@ -1406,8 +1406,8 @@
         },
         {
           "start": 509,
-          "end": 578,
-          "text": "RLS-Therapie mit medizinischem Cannabis | Förderverein Pöttmes e. V. ",
+          "end": 588,
+          "text": "RLS-Therapie mit medizinischem Cannabis | Patientenverband Restless Legs e. V. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9953,
           "oncoco_l3": "CO-Mod",
@@ -1417,9 +1417,9 @@
           "is_cl": false
         },
         {
-          "start": 578,
-          "end": 604,
-          "text": "- Kulturverein Pöttmes e. ",
+          "start": 588,
+          "end": 622,
+          "text": "- Bundesverband für RLS-Betroffene",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.876,
           "oncoco_l3": "CO-Mod",
@@ -1429,9 +1429,9 @@
           "is_cl": false
         },
         {
-          "start": 604,
-          "end": 700,
-          "text": "V. heißt es da, dass man alle möglichen anderen Alternativen bereits aus-probiert haben sollte. ",
+          "start": 622,
+          "end": 727,
+          "text": "-Allerdings heißt es da, dass man alle möglichen anderen Alternativen bereits aus-probiert haben sollte. ",
           "oncoco_leaf": "CO-IF-HP-*-PP-IA",
           "oncoco_score": 0.9075,
           "oncoco_l3": "CO-IF-HP",
@@ -1441,8 +1441,8 @@
           "is_cl": false
         },
         {
-          "start": 700,
-          "end": 799,
+          "start": 727,
+          "end": 826,
           "text": "Hast Du über das RLS mit Deinem Arzt schon gesprochen und andere Therapiemöglichkeiten ausprobiert?",
           "oncoco_leaf": "CO-IF-AC-RF-RPA-*",
           "oncoco_score": 0.9994,
@@ -1453,8 +1453,8 @@
           "is_cl": false
         },
         {
-          "start": 801,
-          "end": 871,
+          "start": 828,
+          "end": 898,
           "text": "Auch wenn Cannabis hier helfen kann, hat es doch auch Nebenwirkungen. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.7304,
@@ -1465,8 +1465,8 @@
           "is_cl": false
         },
         {
-          "start": 871,
-          "end": 945,
+          "start": 898,
+          "end": 972,
           "text": "Du hast das ja auch schon gemerkt, dass es Dich manchmal zu passiv macht. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9991,
@@ -1477,8 +1477,8 @@
           "is_cl": false
         },
         {
-          "start": 945,
-          "end": 1111,
+          "start": 972,
+          "end": 1138,
           "text": "Es ist nicht leicht, die richtige Dosierung zu finden, weil sich mit regelmäßigem Gebrauch die Dosis erhöht, bzw. man mehr benötigt, um die gleiche Wirkung zu haben. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.9818,
@@ -1489,8 +1489,8 @@
           "is_cl": false
         },
         {
-          "start": 1111,
-          "end": 1207,
+          "start": 1138,
+          "end": 1234,
           "text": "Dann kann es mit den Nebenwirkungen schwierig werden und außerdem kann es auch abhängig machen. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.7284,
@@ -1501,8 +1501,8 @@
           "is_cl": false
         },
         {
-          "start": 1207,
-          "end": 1277,
+          "start": 1234,
+          "end": 1304,
           "text": "Das geht leider ganz schleichend und man bekommt es nicht gleich mit. ",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.3257,
@@ -1513,8 +1513,8 @@
           "is_cl": false
         },
         {
-          "start": 1277,
-          "end": 1399,
+          "start": 1304,
+          "end": 1426,
           "text": "Hast Du schon beobachtet, ob Du mehr brauchst als am Anfang, oder ob es schwierig ist, mal eine Weile drauf zu verzichten?",
           "oncoco_leaf": "CO-IF-AC-RF-RPA-*",
           "oncoco_score": 0.983,
@@ -1525,8 +1525,8 @@
           "is_cl": false
         },
         {
-          "start": 1401,
-          "end": 1484,
+          "start": 1428,
+          "end": 1511,
           "text": "Hast Du eigentlich schon Erfahrungen gemacht mit anderen Methoden der Entspannung? ",
           "oncoco_leaf": "CO-IF-AC-RF-RPA-*",
           "oncoco_score": 0.9989,
@@ -1537,8 +1537,8 @@
           "is_cl": false
         },
         {
-          "start": 1484,
-          "end": 1620,
+          "start": 1511,
+          "end": 1647,
           "text": "Da gibt es eine ganze Reihe unterschiedlicher Techniken, Progressive Muskelentspannung, Autogenes Training, Fantasiereisen, Meditation… ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.5889,
@@ -1549,8 +1549,8 @@
           "is_cl": false
         },
         {
-          "start": 1620,
-          "end": 1699,
+          "start": 1647,
+          "end": 1726,
           "text": "Bei einigen dieser Methoden bezahlt auch die Krankenkasse entsprechende Kurse. ",
           "oncoco_leaf": "CO-IF-RA-*-RAP-*",
           "oncoco_score": 0.479,
@@ -1561,8 +1561,8 @@
           "is_cl": false
         },
         {
-          "start": 1699,
-          "end": 1859,
+          "start": 1726,
+          "end": 1886,
           "text": "Vielen Menschen helfen diese Methoden im Alltag, gerade weil sie keine negativen Auswirkungen auf andere Bereiche haben und eben keine negativen Nebenwirkungen.",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.7803,
@@ -1573,8 +1573,8 @@
           "is_cl": false
         },
         {
-          "start": 1861,
-          "end": 2083,
+          "start": 1888,
+          "end": 2110,
           "text": "Es gibt im internet viele kostenfreie Möglichkeiten, das einfach mal auszuprobieren, schau doch mal bei Youtube nach, da findest Du eine ganze Menge an Videos, wo Du einfach mal ausprobieren kannst, ob Dir das auch guttut.",
           "oncoco_leaf": "CO-IF-RA-*-RAP-*",
           "oncoco_score": 0.4338,
@@ -1585,8 +1585,8 @@
           "is_cl": false
         },
         {
-          "start": 2085,
-          "end": 2190,
+          "start": 2112,
+          "end": 2217,
           "text": "Es freut mich, dass die Sache mit der Polizeikontrolle vielleicht doch einfach ohne Konsequenzen bleibt. ",
           "oncoco_leaf": "CO-IF-Mot-*-IAC-*",
           "oncoco_score": 0.9394,
@@ -1597,8 +1597,8 @@
           "is_cl": false
         },
         {
-          "start": 2190,
-          "end": 2217,
+          "start": 2217,
+          "end": 2244,
           "text": "Ich drücke Dir die Daumen. ",
           "oncoco_leaf": "CO-IF-HP-*-PP-IW",
           "oncoco_score": 0.9794,
@@ -1609,8 +1609,8 @@
           "is_cl": false
         },
         {
-          "start": 2217,
-          "end": 2284,
+          "start": 2244,
+          "end": 2311,
           "text": "-Das mit dem Stress mit deinen Eltern kann ich mir gut vorstellen. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9958,
@@ -1621,8 +1621,8 @@
           "is_cl": false
         },
         {
-          "start": 2284,
-          "end": 2392,
+          "start": 2311,
+          "end": 2419,
           "text": "Wahrscheinlich haben sie selbst keine Erfahrung mit Cannabis und halten es für eine sehr gefährliche Droge. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9994,
@@ -1633,8 +1633,8 @@
           "is_cl": false
         },
         {
-          "start": 2392,
-          "end": 2441,
+          "start": 2419,
+          "end": 2468,
           "text": "Hast du eine Idee davon, warum sie so anti sind? ",
           "oncoco_leaf": "CO-IF-AC-RE-RES-*",
           "oncoco_score": 0.9902,
@@ -1645,8 +1645,8 @@
           "is_cl": false
         },
         {
-          "start": 2441,
-          "end": 2571,
+          "start": 2468,
+          "end": 2598,
           "text": "Das könnte uns helfen, bei der Frage, wie Du sie davon überzeugen kannst, dass die Cannabisbehandlung eine gute Idee für Dich ist.",
           "oncoco_leaf": "CO-IF-AO-*-ICO-*",
           "oncoco_score": 0.9939,
@@ -1657,8 +1657,8 @@
           "is_cl": false
         },
         {
-          "start": 2573,
-          "end": 2594,
+          "start": 2600,
+          "end": 2621,
           "text": "Viele Grüße-Caroline-",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.999,

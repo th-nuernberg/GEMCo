@@ -8,8 +8,8 @@
       "spans": [
         {
           "start": 0,
-          "end": 54,
-          "text": "Liebes bke-Team,-ich hoffe, ich bin bei euch richtig? ",
+          "end": 63,
+          "text": "Liebes Familiennetz-Team,-ich hoffe, ich bin bei euch richtig? ",
           "oncoco_leaf": "CL-FB-*-*-*-*",
           "oncoco_score": 0.9993,
           "oncoco_l3": "CL-FB",
@@ -19,8 +19,8 @@
           "is_cl": true
         },
         {
-          "start": 54,
-          "end": 116,
+          "start": 63,
+          "end": 125,
           "text": "Unsere Tochter ist 2 Jahre alt und flippt immer häufiger aus. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.9944,
@@ -31,8 +31,8 @@
           "is_cl": true
         },
         {
-          "start": 116,
-          "end": 182,
+          "start": 125,
+          "end": 191,
           "text": "In letzter Zeit hat-sie ihren kleinen Babybruder sogar gekniffen. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.9267,
@@ -43,8 +43,8 @@
           "is_cl": true
         },
         {
-          "start": 182,
-          "end": 217,
+          "start": 191,
+          "end": 226,
           "text": "Irgendwie wird es immer schlimmer. ",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.2139,
@@ -55,8 +55,8 @@
           "is_cl": true
         },
         {
-          "start": 217,
-          "end": 356,
+          "start": 226,
+          "end": 365,
           "text": "Im Kila sagen mir die Erzieherinnen, zu denen ich einen gute Draht habe über meine ehrenamtliche Vorstandsarbeit, dass sie total lieb ist. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.8951,
@@ -67,8 +67,8 @@
           "is_cl": true
         },
         {
-          "start": 356,
-          "end": 443,
+          "start": 365,
+          "end": 452,
           "text": "Aber zuhause rastet sie aus, schreit mich an,-haut mich oder wirft mit Dingen um sich. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.9927,
@@ -79,8 +79,8 @@
           "is_cl": true
         },
         {
-          "start": 443,
-          "end": 510,
+          "start": 452,
+          "end": 519,
           "text": "Ich weiß nicht, ob das normal ist oder was ich genau falsch mache. ",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.8273,
@@ -91,8 +91,8 @@
           "is_cl": true
         },
         {
-          "start": 510,
-          "end": 602,
+          "start": 519,
+          "end": 611,
           "text": "Vielleicht ist es auch nur eine Phase?-Ihre Wutausbrüche scheinen aus dem Nichts zu kommen. ",
           "oncoco_leaf": "CL-IF-ACP-*-OE-*",
           "oncoco_score": 0.8376,
@@ -103,8 +103,8 @@
           "is_cl": true
         },
         {
-          "start": 602,
-          "end": 703,
+          "start": 611,
+          "end": 712,
           "text": "Gestern als ich gestillt habe und sie bat aufzuräumen, kniff sie ihren Bruder so heftig in den Armn. ",
           "oncoco_leaf": "CL-E-*-*-PT-*",
           "oncoco_score": 0.3253,
@@ -115,8 +115,8 @@
           "is_cl": true
         },
         {
-          "start": 703,
-          "end": 724,
+          "start": 712,
+          "end": 733,
           "text": "Ist das denn normal? ",
           "oncoco_leaf": "CL-IF-ACP-*-Req-*",
           "oncoco_score": 0.9991,
@@ -127,8 +127,8 @@
           "is_cl": true
         },
         {
-          "start": 724,
-          "end": 745,
+          "start": 733,
+          "end": 754,
           "text": "Woran liegt das nur? ",
           "oncoco_leaf": "CL-IF-ACP-*-Req-*",
           "oncoco_score": 0.9992,
@@ -139,8 +139,8 @@
           "is_cl": true
         },
         {
-          "start": 745,
-          "end": 850,
+          "start": 754,
+          "end": 859,
           "text": "Wir sind irgendwie gerade mit unserem Latein am Ende und dankbar für jeden Tipp im Umgang mit ihrer Wut. ",
           "oncoco_leaf": "CL-IF-AO-*-Obj-*",
           "oncoco_score": 0.8824,
@@ -151,8 +151,8 @@
           "is_cl": true
         },
         {
-          "start": 850,
-          "end": 926,
+          "start": 859,
+          "end": 935,
           "text": "Was können wir tun damit es wieder wie frühes ist?-verzweifelte Grüße,-Jana-",
           "oncoco_leaf": "CL-IF-ACP-*-Req-*",
           "oncoco_score": 0.3852,
@@ -536,8 +536,8 @@
         },
         {
           "start": 476,
-          "end": 597,
-          "text": "Ich arbeite (wenn Nico in den Kila kommt wieder) hier am Gesundheitseinrichtung rund um und mit Yersinia enterocolitica… ",
+          "end": 603,
+          "text": "Ich arbeite (wenn Nico in den Kila kommt wieder) hier an einer Gesundheitseinrichtung rund um und mit Yersinia enterocolitica… ",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.8075,
           "oncoco_l3": "CL-IF",
@@ -547,8 +547,8 @@
           "is_cl": true
         },
         {
-          "start": 597,
-          "end": 645,
+          "start": 603,
+          "end": 651,
           "text": "und von daher sehr dankbar für ihre Einordnung. ",
           "oncoco_leaf": "CL-IF-HP-*-PosF-*",
           "oncoco_score": 0.9991,
@@ -559,8 +559,8 @@
           "is_cl": true
         },
         {
-          "start": 645,
-          "end": 705,
+          "start": 651,
+          "end": 711,
           "text": "Ihr Satz zur Anpassungsleistung beschäftigt mich noch sehr. ",
           "oncoco_leaf": "CL-IF-AO-*-Ext-*",
           "oncoco_score": 0.4508,
@@ -571,8 +571,8 @@
           "is_cl": true
         },
         {
-          "start": 705,
-          "end": 943,
+          "start": 711,
+          "end": 949,
           "text": "Philippa ist seit ihrem 2. Lebensjahr im Kila und ich würde sagen, sie ist nach anfänglich gefühlten 4-5 Eingewöhnungswochen, die wegen Krankheit sich etwas hinzogen auch gut angekommen, aber es ist vermutlich wirklich wie sie schreiben. ",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.5875,
@@ -583,8 +583,8 @@
           "is_cl": true
         },
         {
-          "start": 943,
-          "end": 1019,
+          "start": 949,
+          "end": 1025,
           "text": "Sie läuft sehr gut mit und es ist sicher auch laut und anstrengend im Kila. ",
           "oncoco_leaf": "CL-E-*-*-PT-*",
           "oncoco_score": 0.0019,
@@ -595,8 +595,8 @@
           "is_cl": true
         },
         {
-          "start": 1019,
-          "end": 1052,
+          "start": 1025,
+          "end": 1058,
           "text": "Das ist zumindest mein Eindruck. ",
           "oncoco_leaf": "CL-IF-ACP-*-Cons-*",
           "oncoco_score": 0.9217,
@@ -607,8 +607,8 @@
           "is_cl": true
         },
         {
-          "start": 1052,
-          "end": 1133,
+          "start": 1058,
+          "end": 1139,
           "text": "Plus das unsere Nächte zuhause mit Nico auch oftmals etwas ruppig  und kurz sind.",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.7599,
@@ -619,8 +619,8 @@
           "is_cl": true
         },
         {
-          "start": 1135,
-          "end": 1358,
+          "start": 1141,
+          "end": 1364,
           "text": "Danke für ihre Umdeutung und das Kompliment im Verhalten unserer Tochter - so habe ich das tatsächlich noch nicht gesehen - eher als eine (WUT-) Phase, durch die wir eben durch müssen und dir hoffentlich bald vorbei ist :)!",
           "oncoco_leaf": "CL-IF-HP-*-PosF-*",
           "oncoco_score": 0.9984,
@@ -631,8 +631,8 @@
           "is_cl": true
         },
         {
-          "start": 1360,
-          "end": 1424,
+          "start": 1366,
+          "end": 1430,
           "text": "Sie fragten, bei wem sie vor allem die Wut zeigt und rauslässt. ",
           "oncoco_leaf": "CL-O-*-*-UCO-*",
           "oncoco_score": 0.0056,
@@ -643,8 +643,8 @@
           "is_cl": true
         },
         {
-          "start": 1424,
-          "end": 1591,
+          "start": 1430,
+          "end": 1597,
           "text": "Ich würde sagen bei mir was soweit auch für mich okay ist, manchmal vermute ich auch Müdigkeit dahinter oder einen Ruf nach Aufmerksamkeit - wissen Sie wie ich meine? ",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.9974,
@@ -655,8 +655,8 @@
           "is_cl": true
         },
         {
-          "start": 1591,
-          "end": 1681,
+          "start": 1597,
+          "end": 1687,
           "text": "Wenn ich gerade durch Nico mal weniger Zeit habe, flippt sie schnell und aufbrausend aus. ",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.7212,
@@ -667,8 +667,8 @@
           "is_cl": true
         },
         {
-          "start": 1681,
-          "end": 1718,
+          "start": 1687,
+          "end": 1724,
           "text": "Und liess das bisher sehr an mir ab. ",
           "oncoco_leaf": "CL-IF-ACP-*-Cons-*",
           "oncoco_score": 0.3541,
@@ -679,8 +679,8 @@
           "is_cl": true
         },
         {
-          "start": 1718,
-          "end": 1914,
+          "start": 1724,
+          "end": 1920,
           "text": "Mit meiner Mutter hat sie auch ein inniges Verhältnis die beiden tauchen in eine andere Welt ab, wenn meine Mutter zu Besuch ist - da bin ich fast überflüssig, was ich aber auch sehr schön finde. ",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.9925,
@@ -691,8 +691,8 @@
           "is_cl": true
         },
         {
-          "start": 1914,
-          "end": 1976,
+          "start": 1920,
+          "end": 1982,
           "text": "Und einmal hat Philippa auch schon bei ihrer Oma übernachtet. ",
           "oncoco_leaf": "CL-IF-ACP-*-FPA-*",
           "oncoco_score": 0.9966,
@@ -703,8 +703,8 @@
           "is_cl": true
         },
         {
-          "start": 1976,
-          "end": 2009,
+          "start": 1982,
+          "end": 2015,
           "text": "Das war für uns alle sehr schön. ",
           "oncoco_leaf": "CL-IF-HP-*-PosF-*",
           "oncoco_score": 0.9982,
@@ -715,8 +715,8 @@
           "is_cl": true
         },
         {
-          "start": 2009,
-          "end": 2137,
+          "start": 2015,
+          "end": 2143,
           "text": "Sie weinte zwar wohl kurz beim Einschlafen etwas aber die Oma konnte sie schnell ablenken und so hat es Philippa gut gemeistert.",
           "oncoco_leaf": "CL-IF-ACP-*-FPA-*",
           "oncoco_score": 0.5706,
@@ -727,8 +727,8 @@
           "is_cl": true
         },
         {
-          "start": 2139,
-          "end": 2233,
+          "start": 2145,
+          "end": 2239,
           "text": "Ich werde die nächsten Tage mehr auf Beobachtung gehen und versuche ihre Gefühle zu benennen. ",
           "oncoco_leaf": "CL-IF-HP-*-RepRA-*",
           "oncoco_score": 0.99,
@@ -739,8 +739,8 @@
           "is_cl": true
         },
         {
-          "start": 2233,
-          "end": 2402,
+          "start": 2239,
+          "end": 2408,
           "text": "Philippa ist sprachlich schon recht weit, was vermutlich daran liegt, dass wir immer viel zusammen gespielt, gesungen und geschwatzt haben, wenn Papa in der Arbeit ist. ",
           "oncoco_leaf": "CL-IF-ACP-*-FPA-*",
           "oncoco_score": 0.9956,
@@ -751,8 +751,8 @@
           "is_cl": true
         },
         {
-          "start": 2402,
-          "end": 2458,
+          "start": 2408,
+          "end": 2464,
           "text": "In letzter Zeit hat sich das mit Nico etwas verringert. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.7902,
@@ -763,8 +763,8 @@
           "is_cl": true
         },
         {
-          "start": 2458,
-          "end": 2508,
+          "start": 2464,
+          "end": 2514,
           "text": "Denken Sie das es auch damit zu tun haben könnte? ",
           "oncoco_leaf": "CL-IF-ACP-*-Req-*",
           "oncoco_score": 0.9992,
@@ -775,8 +775,8 @@
           "is_cl": true
         },
         {
-          "start": 2508,
-          "end": 2592,
+          "start": 2514,
+          "end": 2598,
           "text": "Meine Hoffnung war, das sie nun im Kila dafür reichlich Ausgleich und Spielzeit hat…",
           "oncoco_leaf": "CL-IF-AO-*-Obj-*",
           "oncoco_score": 0.9961,
@@ -787,8 +787,8 @@
           "is_cl": true
         },
         {
-          "start": 2594,
-          "end": 2670,
+          "start": 2600,
+          "end": 2676,
           "text": "Ich habe eigentlich nur ein Problem, wenn sich ihre Wut gegen Nico richtet. ",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.9867,
@@ -799,8 +799,8 @@
           "is_cl": true
         },
         {
-          "start": 2670,
-          "end": 2837,
+          "start": 2676,
+          "end": 2843,
           "text": "Ich wünsche mir, dass sie mal Geschwister werden die gut miteinander spielen und füreinander da sind- wie sich dies wohl alle Eltern wünschen.-Wie kriegen wir das hin?",
           "oncoco_leaf": "CL-IF-AO-*-Obj-*",
           "oncoco_score": 0.9988,
@@ -811,8 +811,8 @@
           "is_cl": true
         },
         {
-          "start": 2839,
-          "end": 2843,
+          "start": 2845,
+          "end": 2849,
           "text": "Jana",
           "oncoco_leaf": "CL-FB-*-*-*-*",
           "oncoco_score": 0.9797,

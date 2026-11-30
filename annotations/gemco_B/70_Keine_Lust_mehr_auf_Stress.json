@@ -1069,8 +1069,8 @@
           "is_cl": false
         },
         {
-          "start": 1937,
-          "end": 1943,
+          "start": 1935,
+          "end": 1941,
           "text": "Sommer",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9984,
@@ -1658,8 +1658,8 @@
         },
         {
           "start": 3121,
-          "end": 3185,
-          "text": "Liebe Grüße & morgen einen guten Start ins Wochenende!-Sylvie - ",
+          "end": 3183,
+          "text": "Liebe Grüße & morgen einen guten Start ins Wochenende!-Sylvie ",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9989,
           "oncoco_l3": "CO-FC",
@@ -1669,8 +1669,8 @@
           "is_cl": false
         },
         {
-          "start": 3185,
-          "end": 3192,
+          "start": 3183,
+          "end": 3190,
           "text": "Sommer-",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9745,
@@ -2078,8 +2078,8 @@
         },
         {
           "start": 1627,
-          "end": 1650,
-          "text": "Sonnige Grüße-Sylvie - ",
+          "end": 1648,
+          "text": "Sonnige Grüße-Sylvie ",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.999,
           "oncoco_l3": "CO-FC",
@@ -2089,8 +2089,8 @@
           "is_cl": false
         },
         {
-          "start": 1650,
-          "end": 1656,
+          "start": 1648,
+          "end": 1654,
           "text": "Sommer",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9984,
@@ -2390,8 +2390,8 @@
         },
         {
           "start": 1133,
-          "end": 1154,
-          "text": "Liebe Grüße-Sylvie - ",
+          "end": 1152,
+          "text": "Liebe Grüße-Sylvie ",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.999,
           "oncoco_l3": "CO-FC",
@@ -2401,8 +2401,8 @@
           "is_cl": false
         },
         {
-          "start": 1154,
-          "end": 1161,
+          "start": 1152,
+          "end": 1159,
           "text": "Sommer-",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9745,
@@ -2690,8 +2690,8 @@
         },
         {
           "start": 1939,
-          "end": 1960,
-          "text": "Liebe Grüße-Sylvie - ",
+          "end": 1958,
+          "text": "Liebe Grüße-Sylvie ",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.999,
           "oncoco_l3": "CO-FC",
@@ -2701,8 +2701,8 @@
           "is_cl": false
         },
         {
-          "start": 1960,
-          "end": 1967,
+          "start": 1958,
+          "end": 1965,
           "text": "Sommer-",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9745,
@@ -2906,8 +2906,8 @@
         },
         {
           "start": 676,
-          "end": 702,
-          "text": "Ganz liebe Grüße-Sylvie - ",
+          "end": 700,
+          "text": "Ganz liebe Grüße-Sylvie ",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.999,
           "oncoco_l3": "CO-FC",
@@ -2917,8 +2917,8 @@
           "is_cl": false
         },
         {
-          "start": 702,
-          "end": 708,
+          "start": 700,
+          "end": 706,
           "text": "Sommer",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9984,

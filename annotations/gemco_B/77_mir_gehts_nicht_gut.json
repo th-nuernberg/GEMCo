@@ -134,8 +134,8 @@
         },
         {
           "start": 54,
-          "end": 396,
-          "text": "vielen Dank dafür!-Ich bin bke - Heiko, d.h., ein männlicher bke - online - Berater, und das ist hoffentlich ok für Dich.-Wir werden es zusammen klären können, ob es bei mir bleibt oder der Wechsel zu einer Kollegin Dir lieber ist.-Du schreibst, dass Du unsicher bist, ob Du mit Deinem Anliegen hier richtig bist.-Ich bin sicher: das bist Du.",
+          "end": 394,
+          "text": "vielen Dank dafür!-Ich bin Heiko, d.h., ein männlicher Familiennetz-Onlineberater, und das ist hoffentlich ok für Dich.-Wir werden es zusammen klären können, ob es bei mir bleibt oder der Wechsel zu einer Kollegin Dir lieber ist.-Du schreibst, dass Du unsicher bist, ob Du mit Deinem Anliegen hier richtig bist.-Ich bin sicher: das bist Du.",
           "oncoco_leaf": "CO-FA-*-*-*-*",
           "oncoco_score": 0.9907,
           "oncoco_l3": "CO-FA",
@@ -145,8 +145,8 @@
           "is_cl": false
         },
         {
-          "start": 396,
-          "end": 482,
+          "start": 394,
+          "end": 480,
           "text": "-Wenn Deine Problemen oder Themen nicht recht ernst genommen werden, tut mir das leid.",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.953,
@@ -157,8 +157,8 @@
           "is_cl": false
         },
         {
-          "start": 482,
-          "end": 618,
+          "start": 480,
+          "end": 616,
           "text": "-Ich gehe erstmal davon aus, dass Du einen Austausch suchst, jemanden, der Dir zuhört und dass, was Dich beschäftigt, ernst genuig ist.-",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.994,
@@ -169,8 +169,8 @@
           "is_cl": false
         },
         {
-          "start": 620,
-          "end": 738,
+          "start": 618,
+          "end": 736,
           "text": "Wenn Du willst, schreib mir gern genauer, was es ist, dass Du Dich nicht gut fühlst.-So, wie es Dir eben möglich ist.-",
           "oncoco_leaf": "CO-IF-AC-RF-RC-*",
           "oncoco_score": 0.997,
@@ -181,8 +181,8 @@
           "is_cl": false
         },
         {
-          "start": 740,
-          "end": 792,
+          "start": 738,
+          "end": 790,
           "text": "Ich kann nicht immer so schnell wie heute antworten.",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.998,
@@ -193,8 +193,8 @@
           "is_cl": false
         },
         {
-          "start": 792,
-          "end": 920,
+          "start": 790,
+          "end": 918,
           "text": "-Anfangs sind 1, manchmal 2 Mails pro Woche möglich - im Lauf der Zeit finden wir dann genauer den Rhythmus, der hilfreich ist.-",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9925,
@@ -205,8 +205,8 @@
           "is_cl": false
         },
         {
-          "start": 922,
-          "end": 1007,
+          "start": 920,
+          "end": 1005,
           "text": "Also, ich freue mich auf Weiteres - sei herzlich gegrüßt :)-Berater - Heiko Brinkmann",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9978,

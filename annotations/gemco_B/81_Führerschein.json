@@ -284,8 +284,8 @@
       "spans": [
         {
           "start": 0,
-          "end": 11,
-          "text": "Hi Severin,",
+          "end": 9,
+          "text": "Hi Roman,",
           "oncoco_leaf": "CL-FB-*-*-*-*",
           "oncoco_score": 0.9994,
           "oncoco_l3": "CL-FB",
@@ -295,8 +295,8 @@
           "is_cl": true
         },
         {
-          "start": 13,
-          "end": 381,
+          "start": 11,
+          "end": 379,
           "text": "also Kiffen tu ich nur zum Spaß mit meinen Kumpels.-Das gehört für mich schon irgendwo momentan einfach bisschen dazu.-Macht halt wie gesagt Spaß.-Die Frage die ich mir jetzt noch stelle ist, wie kann ich Kiffen und Führerschein am besten kombinieren?-Gibt es hier Empfehlungen wie ich auf der sicheren Seite bin mit dem Grenzwert ohne das Kiffen komplett wegzulassen?",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.9676,
@@ -307,8 +307,8 @@
           "is_cl": true
         },
         {
-          "start": 383,
-          "end": 394,
+          "start": 381,
+          "end": 392,
           "text": "Gruß -Marco",
           "oncoco_leaf": "CL-FB-*-*-*-*",
           "oncoco_score": 0.3101,

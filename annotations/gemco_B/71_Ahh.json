@@ -146,8 +146,8 @@
         },
         {
           "start": 19,
-          "end": 76,
-          "text": "ich bin bke-Beraterin und habe deine Nachricht erhalten. ",
+          "end": 85,
+          "text": "ich bin Familiennetz-Beraterin und habe deine Nachricht erhalten. ",
           "oncoco_leaf": "CO-FA-*-*-*-*",
           "oncoco_score": 0.9968,
           "oncoco_l3": "CO-FA",
@@ -157,8 +157,8 @@
           "is_cl": false
         },
         {
-          "start": 76,
-          "end": 235,
+          "start": 85,
+          "end": 244,
           "text": "Du suchst eine Möglichkeit, die Dauerdiskussionen mit deiner Mutter zu beenden und mal Ruhe davon zu haben - ohne deshalb auf dein Handy verzichten zu müssen. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9995,
@@ -169,8 +169,8 @@
           "is_cl": false
         },
         {
-          "start": 235,
-          "end": 349,
+          "start": 244,
+          "end": 358,
           "text": "Du überlegst was es da für eine Lösung geben könnte, und hast dir gedacht, du könntest auch mal an uns schreiben. ",
           "oncoco_leaf": "CO-IF-AO-*-ICO-*",
           "oncoco_score": 0.2818,
@@ -181,8 +181,8 @@
           "is_cl": false
         },
         {
-          "start": 349,
-          "end": 481,
+          "start": 358,
+          "end": 490,
           "text": "Danke für dein Vertrauen.-Deine Mutter sieht die Sache mit der Handynutzung völlig anders als du, sie benutzt gar das Wort süchtig. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9945,
@@ -193,8 +193,8 @@
           "is_cl": false
         },
         {
-          "start": 481,
-          "end": 768,
+          "start": 490,
+          "end": 777,
           "text": "Schnell scheint es dann zwischen euch zu eskalieren, das Handy kommt weg und du tickst aus.-Wie ist denn die Beziehung zu deiner Mutter ansonsten so? Könnt ihr über andere Dinge gut miteinander reden? Wird deine Mutter vor allem beim Handy so nervös, macht sie sich da besondere Sorgen? ",
           "oncoco_leaf": "CO-IF-AC-RF-RLS-SR",
           "oncoco_score": 0.9671,
@@ -205,8 +205,8 @@
           "is_cl": false
         },
         {
-          "start": 768,
-          "end": 880,
+          "start": 777,
+          "end": 889,
           "text": "-Du fragst dich, was deine Mutter hat - erklärt sie dir weshalb es von ihrer Seite aus diese Diskussionen gibt? ",
           "oncoco_leaf": "CO-IF-AC-RE-RCR-*",
           "oncoco_score": 0.9328,
@@ -217,8 +217,8 @@
           "is_cl": false
         },
         {
-          "start": 880,
-          "end": 1082,
+          "start": 889,
+          "end": 1091,
           "text": "Das sind nun viele Fragen, aber wenn wir verstehen, was genau die Sorge deiner Mutter ist, dann sind wir vermutlich einen Schritt weiter und können überlegen, wie du diese Bedenken entkräften könntest. ",
           "oncoco_leaf": "CO-IF-Mot-*-IAC-*",
           "oncoco_score": 0.4984,
@@ -229,8 +229,8 @@
           "is_cl": false
         },
         {
-          "start": 1082,
-          "end": 1113,
+          "start": 1091,
+          "end": 1122,
           "text": "-Du machst deine Hausaufgaben. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9992,
@@ -241,8 +241,8 @@
           "is_cl": false
         },
         {
-          "start": 1113,
-          "end": 1215,
+          "start": 1122,
+          "end": 1224,
           "text": "Sorgen wegen der Schule werden dann vermutlich nicht der Grund für das Verhalten deiner Mutter sein.  ",
           "oncoco_leaf": "CO-IF-HP-*-ICO-*",
           "oncoco_score": 0.3788,
@@ -253,8 +253,8 @@
           "is_cl": false
         },
         {
-          "start": 1215,
-          "end": 1292,
+          "start": 1224,
+          "end": 1301,
           "text": "Ist es so dass deine Mutter gar nicht versteht, wofür du das Handy brauchst? ",
           "oncoco_leaf": "CO-IF-AC-RE-RCR-*",
           "oncoco_score": 0.3932,
@@ -265,8 +265,8 @@
           "is_cl": false
         },
         {
-          "start": 1292,
-          "end": 1339,
+          "start": 1301,
+          "end": 1348,
           "text": "Habt ihr darüber schon miteinander gesprochen? ",
           "oncoco_leaf": "CO-IF-AC-RF-RPA-*",
           "oncoco_score": 0.9994,
@@ -277,8 +277,8 @@
           "is_cl": false
         },
         {
-          "start": 1339,
-          "end": 1436,
+          "start": 1348,
+          "end": 1445,
           "text": "Und wie gut kann sie sich grundsätzlich in deine Lebenswelt einfühlen?-Was sagt dein Vater dazu? ",
           "oncoco_leaf": "CO-IF-AC-RF-RTP-*",
           "oncoco_score": 0.9331,
@@ -289,8 +289,8 @@
           "is_cl": false
         },
         {
-          "start": 1436,
-          "end": 1480,
+          "start": 1445,
+          "end": 1489,
           "text": "Gibt es noch andere Beteiligte im Konflikt? ",
           "oncoco_leaf": "CO-IF-Mot-*-RS-*",
           "oncoco_score": 0.4764,
@@ -301,8 +301,8 @@
           "is_cl": false
         },
         {
-          "start": 1480,
-          "end": 1678,
+          "start": 1489,
+          "end": 1687,
           "text": "Hat jemand in deiner Umgebung, vielleicht bei den Erwachsenen mehr Verständnis für dich?-Dauerdiskussionen zu Hause sind tatsächlich sehr belastend und halten einen von vielen sinnvollen Dingen ab. ",
           "oncoco_leaf": "CO-IF-Mot-*-RS-*",
           "oncoco_score": 0.9788,
@@ -313,8 +313,8 @@
           "is_cl": false
         },
         {
-          "start": 1678,
-          "end": 1714,
+          "start": 1687,
+          "end": 1723,
           "text": "Es ist nicht schön Streit zu haben. ",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.9722,
@@ -325,8 +325,8 @@
           "is_cl": false
         },
         {
-          "start": 1714,
-          "end": 1821,
+          "start": 1723,
+          "end": 1830,
           "text": "Du möchtest das gerne verändern und hast dir schon Verschiedenes überlegt und nun auch an uns geschrieben. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9967,
@@ -337,8 +337,8 @@
           "is_cl": false
         },
         {
-          "start": 1821,
-          "end": 1932,
+          "start": 1830,
+          "end": 1941,
           "text": "Du hast genug von den Auseinandersetzungen und wie ich sehe bist du auch bereit, deinen Teil dazu beizutragen. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9985,
@@ -349,8 +349,8 @@
           "is_cl": false
         },
         {
-          "start": 1932,
-          "end": 2031,
+          "start": 1941,
+          "end": 2040,
           "text": "Ein für alle Seiten akzeptables Ergebnis wäre dein Wunsch, und das ist ein echt sinnvoller Ansatz. ",
           "oncoco_leaf": "CO-O-*-*-O-*",
           "oncoco_score": 0.5999,
@@ -361,8 +361,8 @@
           "is_cl": false
         },
         {
-          "start": 2031,
-          "end": 2182,
+          "start": 2040,
+          "end": 2191,
           "text": "Was denkst du, was bräuchten deine Eltern, um dich besser zu verstehen?-Worüber ich auch nachdenke ist, was dir helfen könnte, wenn das Handy weg ist. ",
           "oncoco_leaf": "CO-IF-AO-*-ROW-*",
           "oncoco_score": 0.9906,
@@ -373,8 +373,8 @@
           "is_cl": false
         },
         {
-          "start": 2182,
-          "end": 2224,
+          "start": 2191,
+          "end": 2233,
           "text": "Was hilft dir, dich vom Ärger abzulenken? ",
           "oncoco_leaf": "CO-IF-AC-RE-RCR-*",
           "oncoco_score": 0.4398,
@@ -385,8 +385,8 @@
           "is_cl": false
         },
         {
-          "start": 2224,
-          "end": 2300,
+          "start": 2233,
+          "end": 2309,
           "text": "Was kannst du für dich tun, damit es dir trotzdem wieder etwas besser geht? ",
           "oncoco_leaf": "CO-IF-Mot-*-RFC-*",
           "oncoco_score": 0.9925,
@@ -397,8 +397,8 @@
           "is_cl": false
         },
         {
-          "start": 2300,
-          "end": 2380,
+          "start": 2309,
+          "end": 2389,
           "text": "-Ich freue mich auf deine Antwort, liebe Grüße bis dahin,-Familiennetz-Beraterin",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9988,
