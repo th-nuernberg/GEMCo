@@ -4,6 +4,11 @@ GEMCo is a publicly releasable corpus of asynchronous, multi-turn German
 e-mail counselling conversations for mental-health support, written entirely
 by humans. This repository contains the releasable **proxy** part of GEMCo.
 
+**Paper:** *GEMCo: A Validated, Ethically Releasable Proxy for Inaccessible
+Counselling Data* (ICNLSP 2026) —
+[ACL Anthology](https://aclanthology.org/2026.icnlsp-1.20/) ·
+[arXiv:2607.23621](https://arxiv.org/abs/2607.23621)
+
 - **GEMCo-A** (`gemco_A/`) — 50 threads (403 messages). Expert-authored cases:
   two practicing online counsellors collaboratively authored complete cases.
   Fictional, free of real personal data.
@@ -58,6 +63,34 @@ matrices can be rebuilt from these spans, so it is not shipped separately.)
 The held-out **real** counselling data (124 donated conversations) used only to
 validate this proxy is **never released**, for privacy and research-ethics
 reasons. Only aggregate statistics over it are reported in the paper.
+
+## Citation
+
+If you use GEMCo, please cite the paper
+([ACL Anthology](https://aclanthology.org/2026.icnlsp-1.20/),
+[arXiv:2607.23621](https://arxiv.org/abs/2607.23621)):
+
+```bibtex
+@inproceedings{steigerwald-etal-2026-gemco,
+    title = "{GEMC}o: A Validated, Ethically Releasable Proxy for Inaccessible Counselling Data",
+    author = "Steigerwald, Philipp  and
+      Rudolph, Eric  and
+      Stieler, Mara  and
+      Burghardt, Jennifer  and
+      Lehmann, Robert  and
+      Albrecht, Jens",
+    editor = "Abbas, Mourad  and
+      Freihat, Abed Alhakim",
+    booktitle = "Proceedings of the 9th International Conference on Natural Language and Speech Processing ({ICNLSP}-2026)",
+    month = sep,
+    year = "2026",
+    address = "Online",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.icnlsp-1.20/",
+    pages = "199--215",
+    ISBN = "979-8-89176-458-3"
+}
+```
 
 ## License
 
