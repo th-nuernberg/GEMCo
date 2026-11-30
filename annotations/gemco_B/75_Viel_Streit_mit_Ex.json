@@ -134,8 +134,8 @@
       "spans": [
         {
           "start": 0,
-          "end": 97,
-          "text": "Hallo Susanna,-mein Name ist Ingo Winter_02 und Sie sind bei uns in der Onlineberatung gelandet. ",
+          "end": 94,
+          "text": "Hallo Susanna,-mein Name ist Ingo Winter und Sie sind bei uns in der Onlineberatung gelandet. ",
           "oncoco_leaf": "CO-FA-*-*-*-*",
           "oncoco_score": 0.9995,
           "oncoco_l3": "CO-FA",
@@ -145,8 +145,8 @@
           "is_cl": false
         },
         {
-          "start": 97,
-          "end": 148,
+          "start": 94,
+          "end": 145,
           "text": "Ich bin Sozialpädagoge und systemischer Therapeut. ",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.0004,
@@ -157,8 +157,8 @@
           "is_cl": false
         },
         {
-          "start": 148,
-          "end": 266,
+          "start": 145,
+          "end": 263,
           "text": "Ich werde Sie ab sofort hier auf Ihrem Weg begleiten.-Es ist schön, dass Sie den Mut gefasst haben, uns zu schreiben. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.7534,
@@ -169,8 +169,8 @@
           "is_cl": false
         },
         {
-          "start": 266,
-          "end": 367,
+          "start": 263,
+          "end": 364,
           "text": "Wenn ich Ihre Zeilen so lese, kann ich mir gut vorstellen, dass Sie die aktuelle Situation belastet. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9996,
@@ -181,8 +181,8 @@
           "is_cl": false
         },
         {
-          "start": 367,
-          "end": 423,
+          "start": 364,
+          "end": 420,
           "text": "Dabei können auch unterschiedliche Gefühle aufkommen... ",
           "oncoco_leaf": "CO-IF-AC-RE-RES-*",
           "oncoco_score": 0.52,
@@ -193,8 +193,8 @@
           "is_cl": false
         },
         {
-          "start": 423,
-          "end": 582,
+          "start": 420,
+          "end": 579,
           "text": "bei manchen ist es Wut oder Ärger auf den anderen Elternteil, bei anderen wiederum Frust oder Ohnmacht, weil man das Gefühl hat, es endet immer wieder gleich. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.3915,
@@ -205,8 +205,8 @@
           "is_cl": false
         },
         {
-          "start": 582,
-          "end": 604,
+          "start": 579,
+          "end": 601,
           "text": "Wie ist das bei Ihnen?",
           "oncoco_leaf": "CO-IF-AC-RF-RTP-*",
           "oncoco_score": 0.9194,
@@ -217,8 +217,8 @@
           "is_cl": false
         },
         {
-          "start": 606,
-          "end": 685,
+          "start": 603,
+          "end": 682,
           "text": "Bevor ich Ihnen auf Ihre Fragen antworte, möchte ich noch kurz etwas erklären: ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9986,
@@ -229,8 +229,8 @@
           "is_cl": false
         },
         {
-          "start": 685,
-          "end": 779,
+          "start": 682,
+          "end": 776,
           "text": "Ich werde Ihnen im Verlauf der Beratung verschiedene Ideen, Vorschläge oder Impulse mitgeben. ",
           "oncoco_leaf": "CO-IF-AO-*-ICO-*",
           "oncoco_score": 0.9568,
@@ -241,8 +241,8 @@
           "is_cl": false
         },
         {
-          "start": 779,
-          "end": 865,
+          "start": 776,
+          "end": 862,
           "text": "Bitte schauen Sie für sich, was davon zu Ihnen passt und was Sie ausprobieren wollen. ",
           "oncoco_leaf": "CO-IF-HP-*-PP-IA",
           "oncoco_score": 0.9294,
@@ -253,8 +253,8 @@
           "is_cl": false
         },
         {
-          "start": 865,
-          "end": 947,
+          "start": 862,
+          "end": 944,
           "text": "Es kann sein, dass vielleicht etwas dabei ist, mit dem Sie wenig anfangen können. ",
           "oncoco_leaf": "CO-IF-HP-*-IEA",
           "oncoco_score": 0.7197,
@@ -265,8 +265,8 @@
           "is_cl": false
         },
         {
-          "start": 947,
-          "end": 1027,
+          "start": 944,
+          "end": 1024,
           "text": "Wenn das so ist, ist es vollkommen okay, wenn Sie das nicht ausprobieren wollen.",
           "oncoco_leaf": "CO-IF-HP-*-IEA",
           "oncoco_score": 0.7662,
@@ -277,8 +277,8 @@
           "is_cl": false
         },
         {
-          "start": 1029,
-          "end": 1055,
+          "start": 1026,
+          "end": 1052,
           "text": "Aber nun zurück zu Ihnen: ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9824,
@@ -289,8 +289,8 @@
           "is_cl": false
         },
         {
-          "start": 1055,
-          "end": 1169,
+          "start": 1052,
+          "end": 1166,
           "text": "Sie wünschen sich, dass Sie es schaffen können, ruhiger zu bleiben und Lilly aus den Streitereien herauszuhalten. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9949,
@@ -301,8 +301,8 @@
           "is_cl": false
         },
         {
-          "start": 1169,
-          "end": 1287,
+          "start": 1166,
+          "end": 1284,
           "text": "Wäre es möglich, dass Sie mir vielleicht noch ein bisschen genauer beschreiben, wie so ein Streit bei Ihnen aussieht? ",
           "oncoco_leaf": "CO-IF-AC-RF-RC-*",
           "oncoco_score": 0.4646,
@@ -313,8 +313,8 @@
           "is_cl": false
         },
         {
-          "start": 1287,
-          "end": 1382,
+          "start": 1284,
+          "end": 1379,
           "text": "in welchen Situationen geraten Sie in Streit und wie sieht so eine Provokation des Vaters aus? ",
           "oncoco_leaf": "CO-IF-AC-RE-RCR-*",
           "oncoco_score": 0.6444,
@@ -325,8 +325,8 @@
           "is_cl": false
         },
         {
-          "start": 1382,
-          "end": 1503,
+          "start": 1379,
+          "end": 1500,
           "text": "Aus meiner Beratungsarbeit weiß ich, dass vor allem beim Übergaben Streit entstehen kann und die Kinder mittendrin sind. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.7769,
@@ -337,8 +337,8 @@
           "is_cl": false
         },
         {
-          "start": 1503,
-          "end": 1592,
+          "start": 1500,
+          "end": 1589,
           "text": "Das kann für Kinder sehr schlimm sein und es ist sehr schön, dass Sie das ändern möchten.",
           "oncoco_leaf": "CO-IF-Mot-*-ITA-*",
           "oncoco_score": 0.6512,
@@ -349,8 +349,8 @@
           "is_cl": false
         },
         {
-          "start": 1594,
-          "end": 1729,
+          "start": 1591,
+          "end": 1726,
           "text": "Um zu schauen, was hilfreich sein könnte, würde mich interessieren, was Sie bereit schon alles ausprobiert haben, um ruhig zu bleiben? ",
           "oncoco_leaf": "CO-IF-AC-RF-RPA-*",
           "oncoco_score": 0.9989,
@@ -361,8 +361,8 @@
           "is_cl": false
         },
         {
-          "start": 1729,
-          "end": 1784,
+          "start": 1726,
+          "end": 1781,
           "text": "Was war dabei hilfreich und was war weniger hilfreich? ",
           "oncoco_leaf": "CO-IF-AO-*-ROW-*",
           "oncoco_score": 0.9733,
@@ -373,8 +373,8 @@
           "is_cl": false
         },
         {
-          "start": 1784,
-          "end": 1801,
+          "start": 1781,
+          "end": 1798,
           "text": "Da Sie schreiben ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9971,
@@ -385,8 +385,8 @@
           "is_cl": false
         },
         {
-          "start": 1801,
-          "end": 1906,
+          "start": 1798,
+          "end": 1903,
           "text": "Nun wiederholt sich alles, gehe ich davon aus, dass sich Ihre Eltern in Ihrer Kindheit gestritten haben. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9209,
@@ -397,8 +397,8 @@
           "is_cl": false
         },
         {
-          "start": 1906,
-          "end": 1931,
+          "start": 1903,
+          "end": 1928,
           "text": "Liege ich damit richtig? ",
           "oncoco_leaf": "CO-IF-AC-RF-RTP-*",
           "oncoco_score": 0.9634,
@@ -409,8 +409,8 @@
           "is_cl": false
         },
         {
-          "start": 1931,
-          "end": 2028,
+          "start": 1928,
+          "end": 2025,
           "text": "Wenn Sie an eine Streitsituation zwischen Ihren Eltern denken, was hätten Sie sich da gewünscht? ",
           "oncoco_leaf": "CO-IF-AC-RE-RCR-*",
           "oncoco_score": 0.8404,
@@ -421,8 +421,8 @@
           "is_cl": false
         },
         {
-          "start": 2028,
-          "end": 2087,
+          "start": 2025,
+          "end": 2084,
           "text": "Was glauben Sie, hätte es da gebraucht, um Sie zu schützen?",
           "oncoco_leaf": "CO-IF-AO-*-ROW-*",
           "oncoco_score": 0.8951,
@@ -433,8 +433,8 @@
           "is_cl": false
         },
         {
-          "start": 2089,
-          "end": 2171,
+          "start": 2086,
+          "end": 2168,
           "text": "Lassen Sie mich Ihnen noch etwas zu dem erzählen, was da zwischen Ihnen passiert. ",
           "oncoco_leaf": "CO-IF-AC-RF-RC-*",
           "oncoco_score": 0.9584,
@@ -445,8 +445,8 @@
           "is_cl": false
         },
         {
-          "start": 2171,
-          "end": 2255,
+          "start": 2168,
+          "end": 2252,
           "text": "Oft ist das, was zwischen getrennt lebenden Eltern passiert eine innere Achterbahn. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.8705,
@@ -457,8 +457,8 @@
           "is_cl": false
         },
         {
-          "start": 2255,
-          "end": 2361,
+          "start": 2252,
+          "end": 2358,
           "text": "Die kann an Fahrt aufnehmen oder man kann versuchen auszusteigen und die Eskalation dadurch auszubremsen. ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.7086,
@@ -469,8 +469,8 @@
           "is_cl": false
         },
         {
-          "start": 2361,
-          "end": 2492,
+          "start": 2358,
+          "end": 2489,
           "text": "Man selbst dabei jedoch schlecht den anderen Elternteil beeinflussen, dass er weniger provoziert und aus der Achterbahn aussteigt. ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.6852,
@@ -481,8 +481,8 @@
           "is_cl": false
         },
         {
-          "start": 2492,
-          "end": 2663,
+          "start": 2489,
+          "end": 2660,
           "text": "Wir können hier gemeinsam schauen, wie Sie es schaffen können, rechtzeitig aus der Achterbahn auszusteigen, damit Sie in der Ruhe bleiben und die Fassung behalten können. ",
           "oncoco_leaf": "CO-IF-AO-*-ICO-*",
           "oncoco_score": 0.9986,
@@ -493,8 +493,8 @@
           "is_cl": false
         },
         {
-          "start": 2663,
-          "end": 2711,
+          "start": 2660,
+          "end": 2708,
           "text": "Ich nennen das den inneren Pausenknopf drücken. ",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.5274,
@@ -505,8 +505,8 @@
           "is_cl": false
         },
         {
-          "start": 2711,
-          "end": 2754,
+          "start": 2708,
+          "end": 2751,
           "text": "Wenn Sie das so lesen, was meinen Sie dazu?",
           "oncoco_leaf": "CO-IF-AC-RF-RTP-*",
           "oncoco_score": 0.8694,
@@ -517,8 +517,8 @@
           "is_cl": false
         },
         {
-          "start": 2756,
-          "end": 2805,
+          "start": 2753,
+          "end": 2802,
           "text": "Nun bin ich am Ende meiner Nachricht angekommen. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9987,
@@ -529,8 +529,8 @@
           "is_cl": false
         },
         {
-          "start": 2805,
-          "end": 2848,
+          "start": 2802,
+          "end": 2845,
           "text": "Ich würde mich freuen, von Ihnen zu hören. ",
           "oncoco_leaf": "CO-FC-*-*-OPR-*",
           "oncoco_score": 0.9957,
@@ -541,8 +541,8 @@
           "is_cl": false
         },
         {
-          "start": 2848,
-          "end": 2959,
+          "start": 2845,
+          "end": 2956,
           "text": "Gerne können Sie auch schreiben, was Sie in meiner Nachricht als hilfreich oder weniger hilfreich erlebt haben.",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.5732,
@@ -553,8 +553,8 @@
           "is_cl": false
         },
         {
-          "start": 2961,
-          "end": 2996,
+          "start": 2958,
+          "end": 2993,
           "text": "Mit freundlichen Grüßen Ingo Winter",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.999,
@@ -1406,8 +1406,8 @@
         },
         {
           "start": 3858,
-          "end": 3872,
-          "text": "Ingo Winter_02",
+          "end": 3869,
+          "text": "Ingo Winter",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.8003,
           "oncoco_l3": "CO-Mod",
@@ -1850,8 +1850,8 @@
         },
         {
           "start": 1593,
-          "end": 1615,
-          "text": "Viele GrüßeIngo Winter",
+          "end": 1616,
+          "text": "Viele Grüße-Ingo Winter",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.999,
           "oncoco_l3": "CO-FC",
@@ -2666,8 +2666,8 @@
         },
         {
           "start": 3017,
-          "end": 3039,
-          "text": "Viele GrüßeIngo Winter",
+          "end": 3040,
+          "text": "Viele Grüße-Ingo Winter",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.999,
           "oncoco_l3": "CO-FC",

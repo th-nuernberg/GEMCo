@@ -398,8 +398,8 @@
         },
         {
           "start": 2300,
-          "end": 2382,
-          "text": "-Ich freue mich auf deine Antwort, liebe Grüße bis dahin,-[Organisation]-Beraterin",
+          "end": 2380,
+          "text": "-Ich freue mich auf deine Antwort, liebe Grüße bis dahin,-Familiennetz-Beraterin",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9988,
           "oncoco_l3": "CO-FC",
@@ -806,8 +806,8 @@
         },
         {
           "start": 2522,
-          "end": 2680,
-          "text": "Dann hast du Verhandlungsmaterial wenn es um neue Regelungen mit deinen Eltern geht.-Ich bin gespannt auf deine Antwort.-Liebe Grüße, [Organisation]-Beraterin",
+          "end": 2678,
+          "text": "Dann hast du Verhandlungsmaterial wenn es um neue Regelungen mit deinen Eltern geht.-Ich bin gespannt auf deine Antwort.-Liebe Grüße, Familiennetz-Beraterin",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.3101,
           "oncoco_l3": "CO-FC",
@@ -1262,8 +1262,8 @@
         },
         {
           "start": 2704,
-          "end": 2806,
-          "text": "-Ich bin gespannt, welche Erfahrungen du dabei machen wirst.-Herzliche Grüße, [Organisation]-Beraterin",
+          "end": 2804,
+          "text": "-Ich bin gespannt, welche Erfahrungen du dabei machen wirst.-Herzliche Grüße, Familiennetz-Beraterin",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9311,
           "oncoco_l3": "CO-FC",
@@ -1634,8 +1634,8 @@
         },
         {
           "start": 1945,
-          "end": 1991,
-          "text": "-Herzliche Grüße von [Organisation]-Beraterin-",
+          "end": 1989,
+          "text": "-Herzliche Grüße von Familiennetz-Beraterin-",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9989,
           "oncoco_l3": "CO-FC",

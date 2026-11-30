@@ -170,8 +170,8 @@
         },
         {
           "start": 17,
-          "end": 91,
-          "text": "vielen Dank für Ihre Nachricht und Ihr Vertrauen in die Online- Beratung. ",
+          "end": 90,
+          "text": "vielen Dank für Ihre Nachricht und Ihr Vertrauen in die Online-Beratung. ",
           "oncoco_leaf": "CO-IF-Mot-*-ITA-*",
           "oncoco_score": 0.9983,
           "oncoco_l3": "CO-IF-Mot",
@@ -181,8 +181,8 @@
           "is_cl": false
         },
         {
-          "start": 91,
-          "end": 215,
+          "start": 90,
+          "end": 214,
           "text": "Mein Name ist Tina Weyer, ich arbeite als Sozialpädagogin und Suchttherapeutin in der Beratungsstelle Sucht und Prävention. ",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.0006,
@@ -193,8 +193,8 @@
           "is_cl": false
         },
         {
-          "start": 215,
-          "end": 321,
+          "start": 214,
+          "end": 320,
           "text": "Es freut mich, dass Sie sich gemeldet haben, um offen über Ihre Sorgen zu sprechen und sich Rat zu holen. ",
           "oncoco_leaf": "CO-IF-Mot-*-ITA-*",
           "oncoco_score": 0.9929,
@@ -205,8 +205,8 @@
           "is_cl": false
         },
         {
-          "start": 321,
-          "end": 456,
+          "start": 320,
+          "end": 455,
           "text": "Genau dafür ist diese Beratung da!-Ihre Situation ist im Moment sehr belastend und ich verstehe sehr gut, dass Sie sich Sorgen machen. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9454,
@@ -217,8 +217,8 @@
           "is_cl": false
         },
         {
-          "start": 456,
-          "end": 577,
+          "start": 455,
+          "end": 576,
           "text": "Der Schrecken über die Alkoholvergiftung ist groß und Sie machen sich Gedanken, ob Sie irgendetwas falsch gemacht haben. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9996,
@@ -229,8 +229,8 @@
           "is_cl": false
         },
         {
-          "start": 577,
-          "end": 681,
+          "start": 576,
+          "end": 680,
           "text": "Diese Sorge ist meistens unbegründet und die Frage nach der eigenen Schuld belastet Sie nur zusätzlich. ",
           "oncoco_leaf": "CO-IF-HP-*-IEA",
           "oncoco_score": 0.9493,
@@ -241,8 +241,8 @@
           "is_cl": false
         },
         {
-          "start": 681,
-          "end": 825,
+          "start": 680,
+          "end": 824,
           "text": "Ich denke, es ist für Sie und Irene wichtig, jetzt nach vorne zu schauen und den Klinikaufenthalt zum Anlass zu nehmen, gut auf sich zu achten. ",
           "oncoco_leaf": "CO-IF-HP-*-PP-IA",
           "oncoco_score": 0.9765,
@@ -253,8 +253,8 @@
           "is_cl": false
         },
         {
-          "start": 825,
-          "end": 975,
+          "start": 824,
+          "end": 974,
           "text": "Auch für Irene ist es wichtig,  das Erlebte gut zu verarbeiten und zu überlegen, wie sie zukünftig verantwortlich mit dem Thema Alkohol umgehen will. ",
           "oncoco_leaf": "CO-IF-HP-*-IF-*",
           "oncoco_score": 0.0275,
@@ -265,8 +265,8 @@
           "is_cl": false
         },
         {
-          "start": 975,
-          "end": 1042,
+          "start": 974,
+          "end": 1041,
           "text": "Haben Sie bereits versucht, darüber mit Irene dar-über zu sprechen?",
           "oncoco_leaf": "CO-IF-AC-RF-RPA-*",
           "oncoco_score": 0.9994,
@@ -277,8 +277,8 @@
           "is_cl": false
         },
         {
-          "start": 1044,
-          "end": 1114,
+          "start": 1043,
+          "end": 1113,
           "text": "Manchmal gelingt das gut in Zusammenarbeit mit einer Beratungsstelle. ",
           "oncoco_leaf": "CO-IF-RA-*-RAP-*",
           "oncoco_score": 0.9978,
@@ -289,8 +289,8 @@
           "is_cl": false
         },
         {
-          "start": 1114,
-          "end": 1280,
+          "start": 1113,
+          "end": 1279,
           "text": "Für das, was Irene erlebt hat, gibt es bei vielen Beratungsstellen das Angebot HaLT, das persönliche Gespräche für Ihre Tochter, aber auch für Sie als Eltern bietet. ",
           "oncoco_leaf": "CO-IF-RA-*-RAP-*",
           "oncoco_score": 0.994,
@@ -301,8 +301,8 @@
           "is_cl": false
         },
         {
-          "start": 1280,
-          "end": 1337,
+          "start": 1279,
+          "end": 1336,
           "text": "Dieses Angebot ist kostenfrei und unter Schweigepflicht. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9989,
@@ -313,8 +313,8 @@
           "is_cl": false
         },
         {
-          "start": 1337,
-          "end": 1492,
+          "start": 1336,
+          "end": 1491,
           "text": "Wenn Sie daran Interesse haben, kann ich Ihnen gerne noch mehr dazu schreiben oder herausfinden, ob es in Ihrer Nähe eine solche Beratungsmöglichkeit gibt.",
           "oncoco_leaf": "CO-IF-RA-*-RAP-*",
           "oncoco_score": 0.4582,
@@ -325,8 +325,8 @@
           "is_cl": false
         },
         {
-          "start": 1494,
-          "end": 1655,
+          "start": 1493,
+          "end": 1654,
           "text": "Sie schreiben auch, dass Sie mit Irene noch vor Kurzem schöne, gemeinsame Erlebnisse hatten, gemeinsam Filme geschaut und unter einer Decke eingekuschelt waren. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9994,
@@ -337,8 +337,8 @@
           "is_cl": false
         },
         {
-          "start": 1655,
-          "end": 1885,
+          "start": 1654,
+          "end": 1884,
           "text": "Auf der einen Seite gibt es noch die Momente großer Nähe und Vertrautheit und dann wieder ganz abrupt emotionalen Rückzug, aggressive Abgrenzung und auch Verhaltensweisen, die von - teils gefährlichen - Experimenten geprägt sind. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9404,
@@ -349,8 +349,8 @@
           "is_cl": false
         },
         {
-          "start": 1885,
-          "end": 2019,
+          "start": 1884,
+          "end": 2018,
           "text": "Die Lebensphase Pubertät ist nicht nur für die Jugendlichen, sondern auch für die meisten Eltern eine schwierige und belastende Zeit. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.9939,
@@ -361,8 +361,8 @@
           "is_cl": false
         },
         {
-          "start": 2019,
-          "end": 2112,
+          "start": 2018,
+          "end": 2111,
           "text": "Was Sie erleben ist gar nicht ungewöhnlich und sehr viele Eltern geht es ähnlich, wie Ihnen. ",
           "oncoco_leaf": "CO-IF-HP-*-ICO-*",
           "oncoco_score": 0.9064,
@@ -373,8 +373,8 @@
           "is_cl": false
         },
         {
-          "start": 2112,
-          "end": 2254,
+          "start": 2111,
+          "end": 2253,
           "text": "Gibt es in Ihrem Umfeld eine Freundin oder andere Angehörige, mit denen Sie sich vertrauensvoll über das, was Sie erleben, austauschen können?",
           "oncoco_leaf": "CO-IF-AC-RF-RLS-SR",
           "oncoco_score": 0.95,
@@ -385,8 +385,8 @@
           "is_cl": false
         },
         {
-          "start": 2256,
-          "end": 2361,
+          "start": 2255,
+          "end": 2360,
           "text": "Sie haben Zweifel, ob Sie alles richtig gemacht haben und fühlen sich ratlos, oft auch alleine gelassen. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9996,
@@ -397,8 +397,8 @@
           "is_cl": false
         },
         {
-          "start": 2361,
-          "end": 2502,
+          "start": 2360,
+          "end": 2501,
           "text": "Ihr Mann hat beruflich bedingt eine große Distanz und vermutlich müssen Sie vieles, was Sie erleben für sich alleine klären und verarbeiten. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9996,
@@ -409,8 +409,8 @@
           "is_cl": false
         },
         {
-          "start": 2502,
-          "end": 2562,
+          "start": 2501,
+          "end": 2561,
           "text": "Möglicherweise fehlt er nicht nur Ihnen sondern auch Irene. ",
           "oncoco_leaf": "CO-IF-HP-*-ICO-*",
           "oncoco_score": 0.2904,
@@ -421,8 +421,8 @@
           "is_cl": false
         },
         {
-          "start": 2562,
-          "end": 2704,
+          "start": 2561,
+          "end": 2703,
           "text": "-Sie beobachten an Irene noch andere Verhaltensweisen, die Ihnen Sorgen machen, den TikTok Konsum bzw. die Challenges, die sie dort mitmacht. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9996,
@@ -433,8 +433,8 @@
           "is_cl": false
         },
         {
-          "start": 2704,
-          "end": 2839,
+          "start": 2703,
+          "end": 2838,
           "text": "Auch wenn Irene die Versuche abblockt, mit Ihnen über diese Dinge zu sprechen, ist es gut, wenn Sie Ihre Haltung dazu deutlich machen. ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.8534,
@@ -445,8 +445,8 @@
           "is_cl": false
         },
         {
-          "start": 2839,
-          "end": 2926,
+          "start": 2838,
+          "end": 2925,
           "text": "Vielleicht haben Sie auch schon Regeln aufgestellt, die Irenes Mediennutzung begrenzen?",
           "oncoco_leaf": "CO-IF-AC-RF-RPA-*",
           "oncoco_score": 0.9992,
@@ -457,8 +457,8 @@
           "is_cl": false
         },
         {
-          "start": 2928,
-          "end": 3106,
+          "start": 2927,
+          "end": 3105,
           "text": "Manchmal hilft es, sich zu überlegen, welche Faszination die sozialen Medien oder auch der Alkoholkonsum für Jugendliche ausüben, was sie darin suchen und teilweise auch finden. ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.9511,
@@ -469,8 +469,8 @@
           "is_cl": false
         },
         {
-          "start": 3106,
-          "end": 3217,
+          "start": 3105,
+          "end": 3216,
           "text": "Häufig fehlt es auch an guten „Alternativen“ zum Konsum, also zum Beispiel eine erfüllende Freizeitgestaltung. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.9168,
@@ -481,8 +481,8 @@
           "is_cl": false
         },
         {
-          "start": 3217,
-          "end": 3283,
+          "start": 3216,
+          "end": 3282,
           "text": "Wenn Sie möchten, schreiben Sie mir gerne, wie Sie darüber denken.",
           "oncoco_leaf": "CO-FC-*-*-OPR-*",
           "oncoco_score": 0.935,
@@ -493,8 +493,8 @@
           "is_cl": false
         },
         {
-          "start": 3285,
-          "end": 3410,
+          "start": 3284,
+          "end": 3409,
           "text": "Ich freue mich auf Ihre Antwort und versuche, Ihnen innerhalb von spätestens 2-3 Tagen zu antworten.-Viele Grüße-Tina Weyer -",
           "oncoco_leaf": "CO-FC-*-*-OPR-*",
           "oncoco_score": 0.4079,

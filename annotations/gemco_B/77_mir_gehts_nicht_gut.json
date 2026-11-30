@@ -464,8 +464,8 @@
         },
         {
           "start": 41,
-          "end": 214,
-          "text": "...-ich komme jetzt erst zu einer Antwort, nicht ganz so schnell, wie ich es wollte - es wr eine [Organisation] - Tagung in Menden (Sauerland) seit unserem letzten Kontakt.-",
+          "end": 210,
+          "text": "...-ich komme jetzt erst zu einer Antwort, nicht ganz so schnell, wie ich es wollte - es wr eine Familiennetz-Tagung in Menden (Sauerland) seit unserem letzten Kontakt.-",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9872,
           "oncoco_l3": "CO-Mod",
@@ -475,8 +475,8 @@
           "is_cl": false
         },
         {
-          "start": 216,
-          "end": 612,
+          "start": 212,
+          "end": 608,
           "text": "Ich finde, Du solltest das nicht kampflos hinnehmen, sondern Dir Unterstützung auch in der schule suchen, am besten über einen Vertrauenslehrer/lehrerin oder die Schulsozialarbeit.-Dazu kann (!) es sehr hilfreich sein, wenn Du ein entspanntes und freundliches Verhältnis zu Deinem Körper, Deiner Figur herstellst.-Das geht umso besser, jeweniger Du einer bestimmten Norm zu entsprechen versuchst.",
           "oncoco_leaf": "CO-IF-RA-*-RAP-*",
           "oncoco_score": 0.9781,
@@ -487,8 +487,8 @@
           "is_cl": false
         },
         {
-          "start": 614,
-          "end": 728,
+          "start": 610,
+          "end": 724,
           "text": "Wenn Du zu Dir JA! sagen kannst - dann kannst Du anderen gegenüber besser Nein! oder Stopp rufen, am besten laut!-",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.9368,
@@ -499,8 +499,8 @@
           "is_cl": false
         },
         {
-          "start": 730,
-          "end": 757,
+          "start": 726,
+          "end": 753,
           "text": "Ein Tipp: schau mal unter: ",
           "oncoco_leaf": "CO-IF-HP-*-IEA",
           "oncoco_score": 0.4442,
@@ -511,8 +511,8 @@
           "is_cl": false
         },
         {
-          "start": 757,
-          "end": 847,
+          "start": 753,
+          "end": 843,
           "text": "Nadine Blumenthal: das ist eine Tänzerin, die den Normen nicht entspricht - sie weiß was!-",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.9672,
@@ -523,8 +523,8 @@
           "is_cl": false
         },
         {
-          "start": 849,
-          "end": 887,
+          "start": 845,
+          "end": 883,
           "text": "Bis bald? Ich würde mich freuen.-LG!, ",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9908,
@@ -535,8 +535,8 @@
           "is_cl": false
         },
         {
-          "start": 887,
-          "end": 892,
+          "start": 883,
+          "end": 888,
           "text": "Heiko",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9969,

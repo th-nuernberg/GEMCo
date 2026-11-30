@@ -1058,8 +1058,8 @@
         },
         {
           "start": 1916,
-          "end": 1934,
-          "text": "Liebe GrüßeSylvie ",
+          "end": 1935,
+          "text": "Liebe Grüße-Sylvie ",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.999,
           "oncoco_l3": "CO-FC",
@@ -1069,8 +1069,8 @@
           "is_cl": false
         },
         {
-          "start": 1936,
-          "end": 1942,
+          "start": 1937,
+          "end": 1943,
           "text": "Sommer",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9984,
@@ -1658,8 +1658,8 @@
         },
         {
           "start": 3121,
-          "end": 3184,
-          "text": "Liebe Grüße & morgen einen guten Start ins Wochenende!Sylvie - ",
+          "end": 3185,
+          "text": "Liebe Grüße & morgen einen guten Start ins Wochenende!-Sylvie - ",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9989,
           "oncoco_l3": "CO-FC",
@@ -1669,8 +1669,8 @@
           "is_cl": false
         },
         {
-          "start": 3184,
-          "end": 3191,
+          "start": 3185,
+          "end": 3192,
           "text": "Sommer-",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9745,
@@ -2078,8 +2078,8 @@
         },
         {
           "start": 1627,
-          "end": 1647,
-          "text": "Sonnige Grüße-bke - ",
+          "end": 1650,
+          "text": "Sonnige Grüße-Sylvie - ",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.999,
           "oncoco_l3": "CO-FC",
@@ -2089,8 +2089,8 @@
           "is_cl": false
         },
         {
-          "start": 1647,
-          "end": 1653,
+          "start": 1650,
+          "end": 1656,
           "text": "Sommer",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9984,
@@ -2690,8 +2690,8 @@
         },
         {
           "start": 1939,
-          "end": 1959,
-          "text": "Liebe GrüßeSylvie - ",
+          "end": 1960,
+          "text": "Liebe Grüße-Sylvie - ",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.999,
           "oncoco_l3": "CO-FC",
@@ -2701,8 +2701,8 @@
           "is_cl": false
         },
         {
-          "start": 1959,
-          "end": 1966,
+          "start": 1960,
+          "end": 1967,
           "text": "Sommer-",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.9745,

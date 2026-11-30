@@ -8,8 +8,8 @@
       "spans": [
         {
           "start": 0,
-          "end": 65,
-          "text": "Liebes [Organisation]-Team,-ich hoffe, ich bin bei euch richtig? ",
+          "end": 63,
+          "text": "Liebes Familiennetz-Team,-ich hoffe, ich bin bei euch richtig? ",
           "oncoco_leaf": "CL-FB-*-*-*-*",
           "oncoco_score": 0.9993,
           "oncoco_l3": "CL-FB",
@@ -19,8 +19,8 @@
           "is_cl": true
         },
         {
-          "start": 65,
-          "end": 127,
+          "start": 63,
+          "end": 125,
           "text": "Unsere Tochter ist 2 Jahre alt und flippt immer häufiger aus. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.9944,
@@ -31,8 +31,8 @@
           "is_cl": true
         },
         {
-          "start": 127,
-          "end": 193,
+          "start": 125,
+          "end": 191,
           "text": "In letzter Zeit hat sie ihren kleinen Babybruder sogar gekniffen. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.9589,
@@ -43,8 +43,8 @@
           "is_cl": true
         },
         {
-          "start": 193,
-          "end": 228,
+          "start": 191,
+          "end": 226,
           "text": "Irgendwie wird es immer schlimmer. ",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.2139,
@@ -55,8 +55,8 @@
           "is_cl": true
         },
         {
-          "start": 228,
-          "end": 367,
+          "start": 226,
+          "end": 365,
           "text": "Im Kila sagen mir die Erzieherinnen, zu denen ich einen gute Draht habe über meine ehrenamtliche Vorstandsarbeit, dass sie total lieb ist. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.8951,
@@ -67,8 +67,8 @@
           "is_cl": true
         },
         {
-          "start": 367,
-          "end": 454,
+          "start": 365,
+          "end": 452,
           "text": "Aber zuhause rastet sie aus, schreit mich an, haut mich oder wirft mit Dingen um sich. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.9964,
@@ -79,8 +79,8 @@
           "is_cl": true
         },
         {
-          "start": 454,
-          "end": 521,
+          "start": 452,
+          "end": 519,
           "text": "Ich weiß nicht, ob das normal ist oder was ich genau falsch mache. ",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.8273,
@@ -91,8 +91,8 @@
           "is_cl": true
         },
         {
-          "start": 521,
-          "end": 559,
+          "start": 519,
+          "end": 557,
           "text": "Vielleicht ist es auch nur eine Phase?",
           "oncoco_leaf": "CL-IF-RA-*-RF-*",
           "oncoco_score": 0.427,
@@ -103,8 +103,8 @@
           "is_cl": true
         },
         {
-          "start": 561,
-          "end": 614,
+          "start": 559,
+          "end": 612,
           "text": "Ihre Wutausbrüche scheinen aus dem Nichts zu kommen. ",
           "oncoco_leaf": "CL-IF-ACP-*-OE-*",
           "oncoco_score": 0.1276,
@@ -115,8 +115,8 @@
           "is_cl": true
         },
         {
-          "start": 614,
-          "end": 715,
+          "start": 612,
+          "end": 713,
           "text": "Gestern als ich gestillt habe und sie bat aufzuräumen, kniff sie ihren Bruder so heftig in den Armn. ",
           "oncoco_leaf": "CL-E-*-*-PT-*",
           "oncoco_score": 0.3253,
@@ -127,8 +127,8 @@
           "is_cl": true
         },
         {
-          "start": 715,
-          "end": 736,
+          "start": 713,
+          "end": 734,
           "text": "Ist das denn normal? ",
           "oncoco_leaf": "CL-IF-ACP-*-Req-*",
           "oncoco_score": 0.9991,
@@ -139,8 +139,8 @@
           "is_cl": true
         },
         {
-          "start": 736,
-          "end": 757,
+          "start": 734,
+          "end": 755,
           "text": "Woran liegt das nur? ",
           "oncoco_leaf": "CL-IF-ACP-*-Req-*",
           "oncoco_score": 0.9992,
@@ -151,8 +151,8 @@
           "is_cl": true
         },
         {
-          "start": 757,
-          "end": 862,
+          "start": 755,
+          "end": 860,
           "text": "Wir sind irgendwie gerade mit unserem Latein am Ende und dankbar für jeden Tipp im Umgang mit ihrer Wut. ",
           "oncoco_leaf": "CL-IF-AO-*-Obj-*",
           "oncoco_score": 0.8824,
@@ -163,8 +163,8 @@
           "is_cl": true
         },
         {
-          "start": 862,
-          "end": 912,
+          "start": 860,
+          "end": 910,
           "text": "Was können wir tun damit es wieder wie frühes ist?",
           "oncoco_leaf": "CL-IF-AO-*-Obj-*",
           "oncoco_score": 0.9978,
@@ -175,8 +175,8 @@
           "is_cl": true
         },
         {
-          "start": 914,
-          "end": 939,
+          "start": 912,
+          "end": 937,
           "text": "verzweifelte Grüße,-Alina",
           "oncoco_leaf": "CL-FC-*-*-F-*",
           "oncoco_score": 0.1867,
@@ -206,8 +206,8 @@
         },
         {
           "start": 13,
-          "end": 106,
-          "text": "-Ihre Nachricht an die [Organisation]onlineberatung ist angekommen und nun bei mir gelandet. ",
+          "end": 105,
+          "text": "-Ihre Nachricht an die Familiennetz-Onlineberatung ist angekommen und nun bei mir gelandet. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9978,
           "oncoco_l3": "CO-Mod",
@@ -217,8 +217,8 @@
           "is_cl": false
         },
         {
-          "start": 106,
-          "end": 239,
+          "start": 105,
+          "end": 238,
           "text": "Ich arbeite seit vielen Jahren in einer Familienberatungsstelle in Bodenheim und als Peter-Lukas hier in der Online-Beratungsstelle. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.8757,
@@ -229,8 +229,8 @@
           "is_cl": false
         },
         {
-          "start": 239,
-          "end": 381,
+          "start": 238,
+          "end": 380,
           "text": "Ich betreue Ihre Mailanfrage und bleibe auch für nachfolgende Nachrichten Ihr bke-Onlineberater.-Mit Ihrem Anliegen sind Sie bei uns richtig. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9834,
@@ -241,8 +241,8 @@
           "is_cl": false
         },
         {
-          "start": 381,
-          "end": 681,
+          "start": 380,
+          "end": 680,
           "text": "Bis Ihre Kinder 18 Jahre alt sind, haben Sie einen gesetzlichen Anspruch auf Erziehungsberatung zur Unterstützung bei der „Klärung und Bewältigung individueller und familienbezogener Probleme und der zugrunde liegenden Faktoren, bei der Lösung von Erziehungsfragen sowie bei Trennung und Scheidung.“ ",
           "oncoco_leaf": "CO-IF-RA-*-RAP-*",
           "oncoco_score": 0.6633,
@@ -253,8 +253,8 @@
           "is_cl": false
         },
         {
-          "start": 681,
-          "end": 868,
+          "start": 680,
+          "end": 867,
           "text": "Dafür gibt es überall Erziehungsberatungsstellen und auch die bke-Onlineberatung.-Vielen Dank für Ihre offene und ausführliche Nachricht und das Vertrauen, das Sie damit entgegenbringen. ",
           "oncoco_leaf": "CO-IF-RA-*-RAP-*",
           "oncoco_score": 0.4603,
@@ -265,8 +265,8 @@
           "is_cl": false
         },
         {
-          "start": 868,
-          "end": 1100,
+          "start": 867,
+          "end": 1099,
           "text": "Wie gut, dass Sie sich mit Ihren Fragen und Zweifeln nicht einigeln, sondern so offen damit umgehen und einen Austausch darüber suchen.-Sehr verständlich, dass Sie sich Sorgen machen und vielleicht auch ein bisschen hilflos fühlen. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.8564,
@@ -277,8 +277,8 @@
           "is_cl": false
         },
         {
-          "start": 1100,
-          "end": 1140,
+          "start": 1099,
+          "end": 1139,
           "text": "Mit Ihren Fragen sind Sie nicht allein. ",
           "oncoco_leaf": "CO-IF-HP-*-ICO-*",
           "oncoco_score": 0.9694,
@@ -289,8 +289,8 @@
           "is_cl": false
         },
         {
-          "start": 1140,
-          "end": 1658,
+          "start": 1139,
+          "end": 1657,
           "text": "Viele Eltern erleben rund um das dritte Lebensjahr ähnliche Herausforderungen.-Mit etwa drei Jahren durchlaufen Kinder eine wichtige Entwicklungsphase, in der sie ein stärkeres Selbstbewusstsein entwickeln und sich zum ersten Mal intensiv mit Gefühlen wie Frustration, Eifersucht und dem Wunsch nach Autonomie auseinandersetzen. Gleichzeitig fehlt ihnen aber oft noch die Fähigkeit, diese Gefühle zu benennen oder konstruktiv zu regulieren – deshalb kann es zu scheinbar plötzlichen und heftigen Wutausbrüchen kommen. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.9959,
@@ -301,8 +301,8 @@
           "is_cl": false
         },
         {
-          "start": 1658,
-          "end": 2184,
+          "start": 1657,
+          "end": 2183,
           "text": "Diese „Trotzphase“ oder „Autonomiephase“ ist also aus entwicklungspsychologischer Sicht normal und auch wichtig für die Entwicklung Ihres Kindes, für Sie als Eltern aber auch sehr fordernd und anstrengend.-Dass Ihre Tochter im Kila ganz anders wirkt, zeigt, dass sie grundsätzlich die Fähigkeit zur Regulation besitzt – aber zuhause in einer Umgebung ist, in der sie sich sicher genug fühlt, alle Emotionen ungefiltert rauszulassen. Das ist nicht immer leicht auszuhalten, aber eigentlich ein Zeichen für eine stabile Bindung.",
           "oncoco_leaf": "CO-IF-HP-*-ICO-*",
           "oncoco_score": 0.7658,
@@ -313,8 +313,8 @@
           "is_cl": false
         },
         {
-          "start": 2184,
-          "end": 2291,
+          "start": 2183,
+          "end": 2290,
           "text": "-Besonders Ihre Beschreibung des Zwickens des Bruders während des Stillens deutet auch auf Eifersucht hin. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.999,
@@ -325,8 +325,8 @@
           "is_cl": false
         },
         {
-          "start": 2291,
-          "end": 2558,
+          "start": 2290,
+          "end": 2557,
           "text": "Die Ankunft eines Geschwisterkindes ist für viele Kleinkinder eine riesige Umstellung. Es ist, als würde ihre Welt ins Wanken geraten: Plötzlich müssen sie Aufmerksamkeit teilen, verlieren ihre „Alleinstellung“ und erleben die neue Situation oft als sehr bedrohlich. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.5297,
@@ -337,8 +337,8 @@
           "is_cl": false
         },
         {
-          "start": 2558,
-          "end": 2668,
+          "start": 2557,
+          "end": 2667,
           "text": "Aggressives Verhalten gegenüber dem Baby ist dabei nicht ungewöhnlich – auch wenn es schmerzt, das zu erleben.",
           "oncoco_leaf": "CO-IF-HP-*-ICO-*",
           "oncoco_score": 0.5098,
@@ -349,8 +349,8 @@
           "is_cl": false
         },
         {
-          "start": 2668,
-          "end": 2710,
+          "start": 2667,
+          "end": 2709,
           "text": "-Ganz so wie früher wird es nicht werden. ",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.1974,
@@ -361,8 +361,8 @@
           "is_cl": false
         },
         {
-          "start": 2710,
-          "end": 2897,
+          "start": 2709,
+          "end": 2896,
           "text": "Die „Prinzesinnen-Rolle“ wird Ihre Tochter nicht mehr alleine haben, die Aufmerksamkeit und Zeit muss nun eben auf zwei Kinder verteilt werden. Das ist für alle eine neue Herausforderung.",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9713,
@@ -373,8 +373,8 @@
           "is_cl": false
         },
         {
-          "start": 2897,
-          "end": 2979,
+          "start": 2896,
+          "end": 2978,
           "text": "-Sicher haben Sie sich schon viele Gedanken gemacht und auch einiges ausprobiert. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9937,
@@ -385,8 +385,8 @@
           "is_cl": false
         },
         {
-          "start": 2979,
-          "end": 3127,
+          "start": 2978,
+          "end": 3126,
           "text": "Ich versuche mal Ihnen meine Gedanken und Ideen zur Verfügung zu stellen und hoffe, da ist etwas passendes und vielleicht auch neues für Sie dabei: ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9972,
@@ -397,8 +397,8 @@
           "is_cl": false
         },
         {
-          "start": 3127,
-          "end": 3348,
+          "start": 3126,
+          "end": 3347,
           "text": "-Vielleicht ist es irgendwie möglich, Ihrer Tochter regelmäßig kurze, exklusive Aufmerksamkeit – selbst täglich 10 Minuten ungeteilter „Mama- (und/oder Papa-) Zeit“ zu schenken (am besten eine kleine Routine nur für zwei.",
           "oncoco_leaf": "CO-IF-RA-*-N-RAFa",
           "oncoco_score": 0.8793,
@@ -409,8 +409,8 @@
           "is_cl": false
         },
         {
-          "start": 3348,
-          "end": 3519,
+          "start": 3347,
+          "end": 3518,
           "text": "-Klare Ansagen und Grenzen möglichst liebe- und verständnisvoll zu setzen, und dabei ruhig und konsequent zu bleiben, gibt Ihrer Tochter einen klaren Orientierungsrahmen: ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.9564,
@@ -421,8 +421,8 @@
           "is_cl": false
         },
         {
-          "start": 3519,
-          "end": 3624,
+          "start": 3518,
+          "end": 3623,
           "text": "„Ich verstehe, dass du wütend bist, weil du auch Zeit mit mir willst, aber wir hauen/kneifen niemanden“. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.6708,
@@ -433,8 +433,8 @@
           "is_cl": false
         },
         {
-          "start": 3624,
-          "end": 3765,
+          "start": 3623,
+          "end": 3764,
           "text": "Sie darf und muss das noch lernen (und das heißt, es nach und nach immer etwas besser hinzukriegen, und nicht gleich durchgängig zu können). ",
           "oncoco_leaf": "CO-IF-Mot-*-RFC-*",
           "oncoco_score": 0.2909,
@@ -445,8 +445,8 @@
           "is_cl": false
         },
         {
-          "start": 3765,
-          "end": 3903,
+          "start": 3764,
+          "end": 3902,
           "text": "Besonders hilfreich ist es, das „normale“, positive Verhalten deutlich rückzumelden und zu verstärken („das hast Du ja toll hingekriegt“).",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.8861,
@@ -457,8 +457,8 @@
           "is_cl": false
         },
         {
-          "start": 3903,
-          "end": 3944,
+          "start": 3902,
+          "end": 3943,
           "text": "-Diese Phase ist oft sehr kräftezehrend. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.916,
@@ -469,8 +469,8 @@
           "is_cl": false
         },
         {
-          "start": 3944,
-          "end": 4116,
+          "start": 3943,
+          "end": 4115,
           "text": "Deshalb ist es wichtig, immer wieder zu schauen, wann Ihr eigener „Akku auch wiederaufgeladen werden kann“, was Ihnen gut tut, wo Pausen und Erholungsphasen  möglich sind. ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.8905,
@@ -481,8 +481,8 @@
           "is_cl": false
         },
         {
-          "start": 4116,
-          "end": 4216,
+          "start": 4115,
+          "end": 4215,
           "text": "Völlig erschöpfte Eltern können kein sicherer Hafen oder gutes Modell für Emotionsregulierung sein. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.9706,
@@ -493,8 +493,8 @@
           "is_cl": false
         },
         {
-          "start": 4216,
-          "end": 4299,
+          "start": 4215,
+          "end": 4298,
           "text": "-Und seien Sie nicht streng, sondern geduldig mit sich (und dem andern Elternteil. ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.7729,
@@ -505,8 +505,8 @@
           "is_cl": false
         },
         {
-          "start": 4299,
-          "end": 4580,
+          "start": 4298,
+          "end": 4579,
           "text": "Sie dürfen auch mal nicht nur „pädagogisch wertvoll“ handeln, auch mal Fehler machen oder rat- und hilflos sein bei der Begleitung Ihrer Kinder durch ihre großen Gefühle und viele andere Herausforderungen.-Ich hoffe, Sie können was mitnehmen und bin gespannt auf Ihre Rückmeldung. ",
           "oncoco_leaf": "CO-FC-*-*-OPR-*",
           "oncoco_score": 0.3109,
@@ -517,8 +517,8 @@
           "is_cl": false
         },
         {
-          "start": 4580,
-          "end": 4757,
+          "start": 4579,
+          "end": 4756,
           "text": "-Ich wünsche Ihnen viel Kraft, Geduld und auch Zuversicht – es wird nicht für immer so bleiben, auch wenn es sich gerade so anfühlt.-Herzliche und mitfühlende Grüße-Peter-Lukas-",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.7206,

@@ -8,8 +8,8 @@
       "spans": [
         {
           "start": 0,
-          "end": 64,
-          "text": "Liebes [Organisation]Team,-ich hoffe, ich bin bei euch richtig? ",
+          "end": 63,
+          "text": "Liebes Familiennetz-Team,-ich hoffe, ich bin bei euch richtig? ",
           "oncoco_leaf": "CL-FB-*-*-*-*",
           "oncoco_score": 0.9993,
           "oncoco_l3": "CL-FB",
@@ -19,8 +19,8 @@
           "is_cl": true
         },
         {
-          "start": 64,
-          "end": 126,
+          "start": 63,
+          "end": 125,
           "text": "Unsere Tochter ist 4 Jahre alt und flippt immer häufiger aus. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.9944,
@@ -31,8 +31,8 @@
           "is_cl": true
         },
         {
-          "start": 126,
-          "end": 192,
+          "start": 125,
+          "end": 191,
           "text": "In letzter Zeit hat-sie ihren kleinen Babybruder sogar gekniffen. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.9267,
@@ -43,8 +43,8 @@
           "is_cl": true
         },
         {
-          "start": 192,
-          "end": 227,
+          "start": 191,
+          "end": 226,
           "text": "Irgendwie wird es immer schlimmer. ",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.2139,
@@ -55,8 +55,8 @@
           "is_cl": true
         },
         {
-          "start": 227,
-          "end": 366,
+          "start": 226,
+          "end": 365,
           "text": "Im Kila sagen mir die Erzieherinnen, zu denen ich einen gute Draht habe über meine ehrenamtliche Vorstandsarbeit, dass sie total lieb ist. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.8951,
@@ -67,8 +67,8 @@
           "is_cl": true
         },
         {
-          "start": 366,
-          "end": 453,
+          "start": 365,
+          "end": 452,
           "text": "Aber zuhause rastet sie aus, schreit mich an,-haut mich oder wirft mit Dingen um sich. ",
           "oncoco_leaf": "CL-IF-ACP-*-PS-*",
           "oncoco_score": 0.9927,
@@ -79,8 +79,8 @@
           "is_cl": true
         },
         {
-          "start": 453,
-          "end": 520,
+          "start": 452,
+          "end": 519,
           "text": "Ich weiß nicht, ob das normal ist oder was ich genau falsch mache. ",
           "oncoco_leaf": "CL-IF-ACP-*-PD-*",
           "oncoco_score": 0.8273,
@@ -91,8 +91,8 @@
           "is_cl": true
         },
         {
-          "start": 520,
-          "end": 612,
+          "start": 519,
+          "end": 611,
           "text": "Vielleicht ist es auch nur eine Phase?-Ihre Wutausbrüche scheinen aus dem Nichts zu kommen. ",
           "oncoco_leaf": "CL-IF-ACP-*-OE-*",
           "oncoco_score": 0.8376,
@@ -103,8 +103,8 @@
           "is_cl": true
         },
         {
-          "start": 612,
-          "end": 713,
+          "start": 611,
+          "end": 712,
           "text": "Gestern als ich gestillt habe und sie bat aufzuräumen, kniff sie ihren Bruder so heftig in den Armn. ",
           "oncoco_leaf": "CL-E-*-*-PT-*",
           "oncoco_score": 0.3253,
@@ -115,8 +115,8 @@
           "is_cl": true
         },
         {
-          "start": 713,
-          "end": 734,
+          "start": 712,
+          "end": 733,
           "text": "Ist das denn normal? ",
           "oncoco_leaf": "CL-IF-ACP-*-Req-*",
           "oncoco_score": 0.9991,
@@ -127,8 +127,8 @@
           "is_cl": true
         },
         {
-          "start": 734,
-          "end": 755,
+          "start": 733,
+          "end": 754,
           "text": "Woran liegt das nur? ",
           "oncoco_leaf": "CL-IF-ACP-*-Req-*",
           "oncoco_score": 0.9992,
@@ -139,8 +139,8 @@
           "is_cl": true
         },
         {
-          "start": 755,
-          "end": 860,
+          "start": 754,
+          "end": 859,
           "text": "Wir sind irgendwie gerade mit unserem Latein am Ende und dankbar für jeden Tipp im Umgang mit ihrer Wut. ",
           "oncoco_leaf": "CL-IF-AO-*-Obj-*",
           "oncoco_score": 0.8824,
@@ -151,8 +151,8 @@
           "is_cl": true
         },
         {
-          "start": 860,
-          "end": 940,
+          "start": 859,
+          "end": 939,
           "text": "Was können wir tun damit es wieder wie frühes ist?-verzweifelte Grüße,-Caroline-",
           "oncoco_leaf": "CL-IF-ACP-*-Req-*",
           "oncoco_score": 0.3852,
@@ -1646,8 +1646,8 @@
         },
         {
           "start": 3238,
-          "end": 3386,
-          "text": "https://www.example.net/projekt21 Sie doch mal rein, gerade zu Beginn beschreibt Evelyn einige Ideen, wenn die Geschwisterkinder, so wie bei Ihnen. ",
+          "end": 3394,
+          "text": "https://www.example.net/projekt21-Schauen Sie doch mal rein, gerade zu Beginn beschreibt Evelyn einige Ideen, wenn die Geschwisterkinder, so wie bei Ihnen. ",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.4954,
           "oncoco_l3": "CO-O",
@@ -1657,8 +1657,8 @@
           "is_cl": false
         },
         {
-          "start": 3386,
-          "end": 3411,
+          "start": 3394,
+          "end": 3419,
           "text": "noch relativ klein sind. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.884,
@@ -1669,8 +1669,8 @@
           "is_cl": false
         },
         {
-          "start": 3411,
-          "end": 3460,
+          "start": 3419,
+          "end": 3468,
           "text": "Und clonen müssen Sie sich dafür bestimmt nicht. ",
           "oncoco_leaf": "CO-IF-HP-*-IEA",
           "oncoco_score": 0.4833,
@@ -1681,8 +1681,8 @@
           "is_cl": false
         },
         {
-          "start": 3460,
-          "end": 3525,
+          "start": 3468,
+          "end": 3533,
           "text": ";-)-;Zum Schluss noch ein paar Worte von mir zur Autonomiephase, ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9828,
@@ -1693,8 +1693,8 @@
           "is_cl": false
         },
         {
-          "start": 3525,
-          "end": 3584,
+          "start": 3533,
+          "end": 3592,
           "text": "weil Sie hier in Ihrer Mail noch einmal nachgefragt haben. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9309,
@@ -1705,8 +1705,8 @@
           "is_cl": false
         },
         {
-          "start": 3584,
-          "end": 3668,
+          "start": 3592,
+          "end": 3676,
           "text": "Diese Phase liegt in der Entwicklung von Kindern zwischen dem 2. und 3. Lebensjahr. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.9907,
@@ -1717,8 +1717,8 @@
           "is_cl": false
         },
         {
-          "start": 3668,
-          "end": 3726,
+          "start": 3676,
+          "end": 3734,
           "text": "Allerdings gibt es da kein festes Anfangs- bzw. Enddatum. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.6876,
@@ -1729,8 +1729,8 @@
           "is_cl": false
         },
         {
-          "start": 3726,
-          "end": 3930,
+          "start": 3734,
+          "end": 3938,
           "text": "Die Übergänge in der Entwicklung sind eher schleichend und manchmal auch so, dass sich Kinder in einigen Entwicklungsbereichen noch mal zurück entwickeln, um dann etwas neues zu Lernen oder zu verstehen. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.9954,
@@ -1741,8 +1741,8 @@
           "is_cl": false
         },
         {
-          "start": 3930,
-          "end": 4082,
+          "start": 3938,
+          "end": 4090,
           "text": "Je älter ihre Tochter wird, um so mehr reift ihr Hirn und um so mehr kann sie nach und nach, kleine Frustrationen aushalten, weil sie dann gelernt hat: ",
           "oncoco_leaf": "CO-IF-HP-*-IF-*",
           "oncoco_score": 0.2311,
@@ -1753,8 +1753,8 @@
           "is_cl": false
         },
         {
-          "start": 4082,
-          "end": 4153,
+          "start": 4090,
+          "end": 4161,
           "text": "die Welt geht nicht gleich unter, wenn ich etwas nicht gleich bekomme. ",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.9958,
@@ -1765,8 +1765,8 @@
           "is_cl": false
         },
         {
-          "start": 4153,
-          "end": 4317,
+          "start": 4161,
+          "end": 4325,
           "text": "Nach und nach lernt sie verstehen, dass Ärger, Wut oder auch Traurigkeit als Gefühle zu ihr gehören, die dann nicht mehr oder weniger angsteinflößend für sie sind. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.5066,
@@ -1777,8 +1777,8 @@
           "is_cl": false
         },
         {
-          "start": 4317,
-          "end": 4403,
+          "start": 4325,
+          "end": 4411,
           "text": "Darin begleitet zu werden wird jedoch auch weiterhin Ihre Aufgabe als Eltern bleiben. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9784,
@@ -1789,8 +1789,8 @@
           "is_cl": false
         },
         {
-          "start": 4403,
-          "end": 4614,
+          "start": 4411,
+          "end": 4622,
           "text": "Ich geb Ihnen mal ein paar Ideen mit, die ich hier vor Ort für Eltern mit Kindern im Alter von Petra mal zusammengestellt habe:-Bleiben Sie, soweit es Ihnen möglich ist, bei „Wutanfällen“ ihres Kindes gelassen. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.8559,
@@ -1801,8 +1801,8 @@
           "is_cl": false
         },
         {
-          "start": 4614,
-          "end": 4661,
+          "start": 4622,
+          "end": 4669,
           "text": "Lassen Sie es toben, bis es sich beruhigt hat. ",
           "oncoco_leaf": "CO-IF-HP-*-PP-IA",
           "oncoco_score": 0.8649,
@@ -1813,8 +1813,8 @@
           "is_cl": false
         },
         {
-          "start": 4661,
-          "end": 4760,
+          "start": 4669,
+          "end": 4768,
           "text": "Bei manchen hilft „bis 20 zählen“, bei anderen kurz aus dem Raum gehen, bei wieder anderen singen. ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.5338,
@@ -1825,8 +1825,8 @@
           "is_cl": false
         },
         {
-          "start": 4760,
-          "end": 4946,
+          "start": 4768,
+          "end": 4954,
           "text": "In diesen Momenten ist ihr Kind total im Gefühl und für vernünftige Worte überhaupt nicht erreichbar.-Beginnende Wutreaktionen lassen sich manchmal durch Ablenkung oder Humor auffangen. ",
           "oncoco_leaf": "CO-IF-HP-*-ICO-*",
           "oncoco_score": 0.3809,
@@ -1837,8 +1837,8 @@
           "is_cl": false
         },
         {
-          "start": 4946,
-          "end": 5120,
+          "start": 4954,
+          "end": 5128,
           "text": "Personifizieren Sie die Wut!-Wer ist da eigentlich wütend? Die ganze Petra?  Oder hockt da ein Wutmonster auf der Schulter und stachelt sie an? Oder tobt ein Wutbär im Kopf? ",
           "oncoco_leaf": "CO-IF-AC-RE-RES-*",
           "oncoco_score": 0.9772,
@@ -1849,8 +1849,8 @@
           "is_cl": false
         },
         {
-          "start": 5120,
-          "end": 5406,
+          "start": 5128,
+          "end": 5414,
           "text": "-Es gibt viele, sehr schöne Kinderbücher dazu, z.B. „Die kleine Motzkuh“.-Manche Kinder beruhigen sich und können ihre Wut eher beenden, wenn man sie liebevoll in den Arm nimmt und Verständnis für ihre Wut zeigt. Andere lässt man lieber in Ruhe, Berührungen machen sie nur noch wilder. ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.4532,
@@ -1861,8 +1861,8 @@
           "is_cl": false
         },
         {
-          "start": 5406,
-          "end": 5428,
+          "start": 5414,
+          "end": 5436,
           "text": "Wie ist es bei Petra? ",
           "oncoco_leaf": "CO-IF-AC-RF-RTP-*",
           "oncoco_score": 0.9795,
@@ -1873,8 +1873,8 @@
           "is_cl": false
         },
         {
-          "start": 5428,
-          "end": 5494,
+          "start": 5436,
+          "end": 5502,
           "text": "Ich gebe oft mit, den kleinen „Wut-Zwerg“ nicht allein zu lassen. ",
           "oncoco_leaf": "CO-IF-Mot-*-IAC-*",
           "oncoco_score": 0.0078,
@@ -1885,8 +1885,8 @@
           "is_cl": false
         },
         {
-          "start": 5494,
-          "end": 5589,
+          "start": 5502,
+          "end": 5597,
           "text": "Kleine Menschen werden wütend, weil sie leiden. An Überforderung, Unsicherheit, Hilflosigkeit. ",
           "oncoco_leaf": "CO-IF-HP-*-ITFE-*",
           "oncoco_score": 0.8113,
@@ -1897,8 +1897,8 @@
           "is_cl": false
         },
         {
-          "start": 5589,
-          "end": 5672,
+          "start": 5597,
+          "end": 5680,
           "text": "Wenn Eltern ihr verzweifeltes Kind in den Arm nehmen, lernt es etwas Wesentliches: ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.8982,
@@ -1909,8 +1909,8 @@
           "is_cl": false
         },
         {
-          "start": 5672,
-          "end": 5737,
+          "start": 5680,
+          "end": 5745,
           "text": "Mama und Papa haben mich immer lieb, auch wenn ich wütend werde. ",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.8953,
@@ -1921,8 +1921,8 @@
           "is_cl": false
         },
         {
-          "start": 5737,
-          "end": 5791,
+          "start": 5745,
+          "end": 5799,
           "text": "Sie helfen und trösten mich in schlimmen Situationen. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9294,
@@ -1933,8 +1933,8 @@
           "is_cl": false
         },
         {
-          "start": 5791,
-          "end": 5858,
+          "start": 5799,
+          "end": 5866,
           "text": "Das gibt Sicherheit.-Fassen Sie die Gefühle Ihres Kindes in Worte. ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.9736,
@@ -1945,8 +1945,8 @@
           "is_cl": false
         },
         {
-          "start": 5858,
-          "end": 5934,
+          "start": 5866,
+          "end": 5942,
           "text": "Für kleine Menschen sind große Gefühle nur schwer in den Griff zu bekommen. ",
           "oncoco_leaf": "CO-O-*-*-UCO-*",
           "oncoco_score": 0.9544,
@@ -1957,8 +1957,8 @@
           "is_cl": false
         },
         {
-          "start": 5934,
-          "end": 5950,
+          "start": 5942,
+          "end": 5958,
           "text": "Sagen Sie etwa: ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.3758,
@@ -1969,8 +1969,8 @@
           "is_cl": false
         },
         {
-          "start": 5950,
-          "end": 5999,
+          "start": 5958,
+          "end": 6007,
           "text": "Du bist wütend, weil du jetzt Schokolade willst. ",
           "oncoco_leaf": "CO-IF-AC-RF-SRx-*",
           "oncoco_score": 0.9995,
@@ -1981,8 +1981,8 @@
           "is_cl": false
         },
         {
-          "start": 5999,
-          "end": 6032,
+          "start": 6007,
+          "end": 6040,
           "text": "Und äußern Sie einen Wunsch wie: ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.4884,
@@ -1993,8 +1993,8 @@
           "is_cl": false
         },
         {
-          "start": 6032,
-          "end": 6157,
+          "start": 6040,
+          "end": 6165,
           "text": "Aber ich möchte nicht, dass du deshalb so schreist“-Kündigen Sie ihrem Kind an, was als nächstes im Tagesablauf geplant ist. ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.9568,
@@ -2005,8 +2005,8 @@
           "is_cl": false
         },
         {
-          "start": 6157,
-          "end": 6402,
+          "start": 6165,
+          "end": 6410,
           "text": "So hat das Kind die Möglichkeit, sich auf Veränderungen einzustellen und wird nicht aus einer Situation „herausgerissen“.-Schauen Sie immer wieder nach Situationen, wo es selbst etwas machen kann, z.B. beim Anziehen, Tisch decken, sich waschen. ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.9828,
@@ -2017,8 +2017,8 @@
           "is_cl": false
         },
         {
-          "start": 6402,
-          "end": 6535,
+          "start": 6410,
+          "end": 6543,
           "text": "Planen Sie dafür entsprechend mehr Zeit ein, denn ihr Kind braucht für uns alltägliche und automatisierte Abläufe mehr Zeit als wir. ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.9122,
@@ -2029,8 +2029,8 @@
           "is_cl": false
         },
         {
-          "start": 6535,
-          "end": 6580,
+          "start": 6543,
+          "end": 6588,
           "text": "Lassen Sie ihr Kind durchaus „ausprobieren“. ",
           "oncoco_leaf": "CO-IF-RA-*-N-RAFa",
           "oncoco_score": 0.9906,
@@ -2041,8 +2041,8 @@
           "is_cl": false
         },
         {
-          "start": 6580,
-          "end": 6728,
+          "start": 6588,
+          "end": 6736,
           "text": "Es muss auch mal Fehler machen dürfen, ausprobieren, was geht (vielleicht die Treppe hoch) und was nicht geht (in Papas Schuhen zum Bäcker laufen). ",
           "oncoco_leaf": "CO-IF-HP-*-IPFR-*",
           "oncoco_score": 0.8449,
@@ -2053,8 +2053,8 @@
           "is_cl": false
         },
         {
-          "start": 6728,
-          "end": 6778,
+          "start": 6736,
+          "end": 6786,
           "text": "Auf ein „Kann ich allein!“ könnten Sie antworten. ",
           "oncoco_leaf": "CO-IF-HP-*-IEA",
           "oncoco_score": 0.6669,
@@ -2065,8 +2065,8 @@
           "is_cl": false
         },
         {
-          "start": 6778,
-          "end": 6839,
+          "start": 6786,
+          "end": 6847,
           "text": "„Super! Sag mir, wenn du Hilfe brauchst“ und dann Zeit geben.",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.6924,
@@ -2077,8 +2077,8 @@
           "is_cl": false
         },
         {
-          "start": 6841,
-          "end": 6891,
+          "start": 6849,
+          "end": 6899,
           "text": "Soweit erst mal an dieser Stelle, liebe Caroline. ",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.8005,
@@ -2089,8 +2089,8 @@
           "is_cl": false
         },
         {
-          "start": 6891,
-          "end": 6937,
+          "start": 6899,
+          "end": 6945,
           "text": "Ich hoffe, ich hab nicht zu viel geschrieben. ",
           "oncoco_leaf": "CO-Mod-*-*-*-*",
           "oncoco_score": 0.9979,
@@ -2101,8 +2101,8 @@
           "is_cl": false
         },
         {
-          "start": 6937,
-          "end": 7017,
+          "start": 6945,
+          "end": 7025,
           "text": "Ich freue mich, wieder von Ihnen zu lesen und wie es Ihnen weiter ergangen ist. ",
           "oncoco_leaf": "CO-FC-*-*-OPR-*",
           "oncoco_score": 0.6251,
@@ -2113,8 +2113,8 @@
           "is_cl": false
         },
         {
-          "start": 7017,
-          "end": 7047,
+          "start": 7025,
+          "end": 7055,
           "text": "Liebe Grüße von Isabelle Hoyer",
           "oncoco_leaf": "CO-FC-*-*-F-*",
           "oncoco_score": 0.999,
